@@ -113,3 +113,48 @@ export async function putRepoJson<T>(
   const result = (await res.json()) as { content: { sha: string } };
   return result.content.sha;
 }
+
+export async function putRepoBinary(
+  filePath: string,
+  base64Content: string,
+  commitMessage: string,
+  token: string,
+): Promise<string> {
+  // Check if file exists to get sha for overwriting (404 is normal for new files)
+  let existingSha: string | undefined;
+  const checkRes = await fetch(
+    `${API_BASE}/contents/${filePath}?ref=${GITHUB_BRANCH}`,
+    { headers: authHeaders(token), cache: 'no-store' },
+  );
+  if (checkRes.ok) {
+    const existing = (await checkRes.json()) as { sha?: string };
+    existingSha = existing.sha;
+  }
+
+  const body: Record<string, unknown> = {
+    message: commitMessage,
+    content: base64Content,
+    branch: GITHUB_BRANCH,
+  };
+  if (existingSha) {
+    body.sha = existingSha;
+  }
+
+  const res = await fetch(`${API_BASE}/contents/${filePath}`, {
+    method: 'PUT',
+    headers: {
+      ...authHeaders(token),
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(body),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text().catch(() => '');
+    throw new Error(
+      `Échec de l’upload sur ${filePath} (HTTP ${res.status}). ${errText.slice(0, 120)}`,
+    );
+  }
+  const result = (await res.json()) as { content: { sha: string } };
+  return result.content.sha;
+}

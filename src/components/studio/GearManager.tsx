@@ -8,11 +8,13 @@ import {
   X,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ImageUploader } from '@/components/studio/ImageUploader';
 import { Button } from '@/components/ui/Button';
 import type { GearProduct, ProductCategorySlug, ProductSpec } from '@/types';
 
 interface GearManagerProps {
   products: GearProduct[];
+  token: string;
   isSaving: boolean;
   onSaveProducts: (nextProducts: GearProduct[], commitMessage: string) => Promise<void>;
 }
@@ -60,6 +62,7 @@ function createEmptyProduct(): GearProduct {
 
 export function GearManager({
   products,
+  token,
   isSaving,
   onSaveProducts,
 }: GearManagerProps) {
@@ -307,16 +310,14 @@ export function GearManager({
             </div>
           </div>
 
-          <div>
-            <label className="block text-[11px] font-bold uppercase tracking-[0.14em] text-[#111111]">
-              Image URL (HTTPS)
-            </label>
-            <input
-              type="url"
+          <div className="md:col-span-2">
+            <ImageUploader
+              label="Image (URL HTTPS ou upload direct)"
               value={editing.imageUrl}
-              onChange={(e) => setEditing({ ...editing, imageUrl: e.target.value })}
-              placeholder="https://images.unsplash.com/..."
-              className="mt-1.5 h-10 w-full border border-[#deded9] bg-[#F3F3F0] px-3 text-sm focus:border-[#111111] focus:outline-none"
+              token={token}
+              folder="gear"
+              slugHint={editing.slug || editing.name}
+              onChange={(nextUrl) => setEditing({ ...editing, imageUrl: nextUrl })}
             />
           </div>
 

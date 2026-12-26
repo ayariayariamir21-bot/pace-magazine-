@@ -19,6 +19,7 @@ import {
 import { Link } from 'react-router-dom';
 import { EventsManager } from '@/components/studio/EventsManager';
 import { GearManager } from '@/components/studio/GearManager';
+import { ImageUploader } from '@/components/studio/ImageUploader';
 import { Button } from '@/components/ui/Button';
 import { CategoryBadge } from '@/components/ui/CategoryBadge';
 import {
@@ -773,6 +774,7 @@ export function StudioPage() {
           <div className="mt-8">
             <EventsManager
               events={eventsPayload.events}
+              token={token}
               isSaving={isSaving}
               onSaveEvents={handleSaveEvents}
             />
@@ -784,6 +786,7 @@ export function StudioPage() {
           <div className="mt-8">
             <GearManager
               products={productsPayload.products}
+              token={token}
               isSaving={isSaving}
               onSaveProducts={handleSaveProducts}
             />
@@ -1074,15 +1077,13 @@ export function StudioPage() {
 
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
-                <label className="block text-[11px] font-bold uppercase tracking-[0.14em]">
-                  Image URL (droits vérifiés uniquement)
-                </label>
-                <input
-                  type="url"
+                <ImageUploader
+                  label="Image (droits vérifiés — URL ou upload direct)"
                   value={draft.imageUrl}
-                  onChange={(e) => setDraft({ ...draft, imageUrl: e.target.value })}
-                  placeholder="https://..."
-                  className="mt-1.5 h-11 w-full border border-[#deded9] bg-[#F3F3F0] px-3 text-sm focus:border-[#111111] focus:outline-none"
+                  token={token}
+                  folder="articles"
+                  slugHint={draft.slug || draft.title.fr || draft.title.en}
+                  onChange={(nextUrl) => setDraft({ ...draft, imageUrl: nextUrl })}
                 />
               </div>
               <div>

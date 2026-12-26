@@ -9,11 +9,13 @@ import {
   X,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ImageUploader } from '@/components/studio/ImageUploader';
 import { Button } from '@/components/ui/Button';
 import type { DistanceFilter, EventDiscipline, MarathonEvent } from '@/types';
 
 interface EventsManagerProps {
   events: MarathonEvent[];
+  token: string;
   isSaving: boolean;
   onSaveEvents: (nextEvents: MarathonEvent[], commitMessage: string) => Promise<void>;
 }
@@ -68,6 +70,7 @@ function createEmptyEvent(): MarathonEvent {
 
 export function EventsManager({
   events,
+  token,
   isSaving,
   onSaveEvents,
 }: EventsManagerProps) {
@@ -416,16 +419,14 @@ export function EventsManager({
             </div>
           </div>
 
-          <div>
-            <label className="block text-[11px] font-bold uppercase tracking-[0.14em] text-[#111111]">
-              Image URL (HTTPS)
-            </label>
-            <input
-              type="url"
+          <div className="md:col-span-2">
+            <ImageUploader
+              label="Image (URL HTTPS ou upload direct)"
               value={editing.imageUrl}
-              onChange={(e) => setEditing({ ...editing, imageUrl: e.target.value })}
-              placeholder="https://images.unsplash.com/..."
-              className="mt-1.5 h-10 w-full border border-[#deded9] bg-[#F3F3F0] px-3 text-sm focus:border-[#111111] focus:outline-none"
+              token={token}
+              folder="events"
+              slugHint={editing.slug || editing.name}
+              onChange={(nextUrl) => setEditing({ ...editing, imageUrl: nextUrl })}
             />
           </div>
 
