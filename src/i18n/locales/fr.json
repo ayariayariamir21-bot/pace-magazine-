@@ -1,0 +1,307 @@
+{
+  "brand": {
+    "name": "PACE",
+    "suffix": "MAGAZINE",
+    "fullName": "PACE MAGAZINE",
+    "slogan": "LE MONDE DE LA COURSE. UNE DESTINATION."
+  },
+  "announcement": {
+    "badge": "ÉDITION DÉMO",
+    "message": "Aperçu Phase 02 — Expérience éditoriale multi-pages avec contenu de démonstration clairement identifié.",
+    "cta": "Voir les archives"
+  },
+  "nav": {
+    "home": "Accueil",
+    "news": "Actualités",
+    "marathons": "Marathons",
+    "events": "Événements",
+    "gear": "Équipement",
+    "training": "Entraînement",
+    "trail": "Trail",
+    "nutrition": "Nutrition",
+    "technology": "Technologie",
+    "search": "Rechercher",
+    "searchPlaceholder": "Rechercher articles, courses, équipement...",
+    "openMenu": "Ouvrir le menu de navigation",
+    "closeMenu": "Fermer le menu de navigation",
+    "closeSearch": "Fermer la recherche",
+    "bookmarks": "Favoris",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au contenu principal",
+    "offlineBanner": "Vous êtes actuellement hors ligne. Affichage du contenu en cache."
+  },
+  "hero": {
+    "kicker": "EN COUVERTURE · DÉMO",
+    "readStory": "Lire l'article",
+    "saveStory": "Enregistrer",
+    "savedStory": "Enregistré",
+    "latestBriefs": "Dépêches",
+    "minRead": "{{count}} min de lecture",
+    "demoBadge": "CONTENU DÉMO"
+  },
+  "sections": {
+    "latestNews": {
+      "eyebrow": "LA DÉPÊCHE",
+      "title": "Dernières actualités running",
+      "subtitle": "Compétitions internationales, route, trail, sorties matériel et science de l'entraînement — édition démo.",
+      "viewAll": "Toutes les actualités",
+      "allCategories": "Tout",
+      "emptyState": "Aucun article de démonstration ne correspond à ce filtre."
+    },
+    "events": {
+      "eyebrow": "CALENDRIER",
+      "title": "Marathons & Trails à la une",
+      "subtitle": "Les grands rendez-vous route et montagne. Les dates et statuts sont fournis à titre de démonstration.",
+      "viewAll": "Tout le calendrier",
+      "viewDetails": "Fiche course",
+      "elevation": "Dénivelé +",
+      "distance": "Distance",
+      "status": {
+        "open": "Inscriptions ouvertes (Démo)",
+        "upcoming": "À venir (Démo)",
+        "lottery": "Tirage bientôt (Démo)"
+      }
+    },
+    "gear": {
+      "eyebrow": "LABO ÉQUIPEMENT",
+      "title": "Équipement running à la une",
+      "subtitle": "Concepts de chaussures, montres GPS, textiles et nutrition — catalogue de démonstration.",
+      "viewAll": "Explorer l'équipement"
+    },
+    "categories": {
+      "eyebrow": "PILIERS ÉDITORIAUX",
+      "title": "Explorer par rubrique",
+      "subtitle": "Sept rédactions dédiées couvrant chaque kilomètre de la culture running moderne.",
+      "articlesCount": "{{count}} articles démo",
+      "explore": "Voir la rubrique",
+      "descriptions": {
+        "news": "Championnats internationaux, courses sur route, records et portraits d'athlètes.",
+        "marathons": "Grands parcours urbains, guides d'allure, minima et récits de course.",
+        "gear": "Chaussures carbone, modèles quotidiens, montres GPS et tests textiles.",
+        "training": "Planification, travail au seuil lactique, biomécanique et récupération.",
+        "trail": "Ultras alpins, kilomètres verticaux, sécurité en montagne et endurance.",
+        "nutrition": "Recharge glucidique, ravitaillement, hydratation et stratégie micronutritionnelle.",
+        "technology": "Montres GNSS double fréquence, indicateurs VFC, capteurs et données."
+      }
+    },
+    "manifesto": {
+      "eyebrow": "NOTRE EXIGENCE",
+      "quote": "Chaque foulée raconte une histoire. Des séances à l'aube en ville aux traversées de crêtes en altitude, nous couvrons la course avec exigence, clarté et respect des kilomètres.",
+      "note": "Prototype de magazine digital indépendant consacré à la course — Phase 02."
+    }
+  },
+  "article": {
+    "by": "Par",
+    "readMore": "Lire l'article",
+    "save": "Enregistrer",
+    "saved": "Enregistré",
+    "demoLabel": "Démo",
+    "demoNotice": "Article de démonstration pour la Phase 03. Les noms, dates et analyses sont des contenus fictifs.",
+    "importedNotice": "Résumé RSS importé — Extrait court uniquement. Les droits complets et l'article original appartiennent à {{source}}.",
+    "sourceLabel": "Source",
+    "readOriginal": "Lire l'article original",
+    "originalLanguage": "Langue d'origine : {{lang}}",
+    "status": {
+      "demo": "Démo",
+      "imported": "RSS importé",
+      "pending_review": "En révision",
+      "verified": "Vérifié",
+      "rejected": "Rejeté"
+    },
+    "close": "Fermer",
+    "readingTime": "{{count}} min de lecture",
+    "share": "Partager",
+    "copyLink": "Copier le lien",
+    "copied": "Copié",
+    "related": "Articles liés",
+    "previous": "Article précédent",
+    "next": "Article suivant",
+    "readingProgress": "Progression de lecture",
+    "notFoundTitle": "Article introuvable",
+    "notFoundText": "Cette adresse ne correspond à aucun article démo dans les archives."
+  },
+  "newsPage": {
+    "eyebrow": "ARCHIVES ACTUALITÉS",
+    "title": "Actualités & Grands Formats",
+    "subtitle": "Parcourez l'ensemble des articles démo sur la route, le trail, l'équipement, l'entraînement, la nutrition et la technologie.",
+    "featuredLabel": "À la une",
+    "popularTitle": "Les plus lus (Démo)",
+    "sortLabel": "Trier par",
+    "sortLatest": "Récents",
+    "sortPopular": "Populaires",
+    "searchPlaceholder": "Filtrer les archives par mot-clé...",
+    "loadMore": "Charger plus d'articles",
+    "showingCount": "{{shown}} sur {{total}} articles affichés",
+    "filterStatus": "Statut",
+    "filterSource": "Source",
+    "allStatuses": "Tous les statuts",
+    "allSources": "Toutes les sources",
+    "loadingFeed": "Vérification des derniers articles vérifiés...",
+    "feedError": "Le flux d'articles publiés est temporairement indisponible. Affichage du contenu éditorial démo."
+  },
+  "categoryPage": {
+    "featuredLabel": "Sélection de la rubrique",
+    "collectionTitle": "Articles de la rubrique",
+    "emptyState": "Aucun article de démonstration n'est encore publié dans cette rubrique.",
+    "allCategories": "Toutes les rubriques",
+    "notFoundTitle": "Rubrique introuvable",
+    "notFoundText": "Cette rubrique éditoriale n'existe pas."
+  },
+  "eventsPage": {
+    "eyebrow": "CALENDRIER INTERNATIONAL",
+    "title": "Marathons & Trails",
+    "subtitle": "Calendrier d'exemple pour les marathons, semi-marathons, 10 km et ultras alpins. Données fournies à titre de démonstration uniquement.",
+    "searchPlaceholder": "Rechercher une course, ville ou pays...",
+    "filterDistance": "Distance",
+    "filterDiscipline": "Discipline",
+    "filterCountry": "Pays",
+    "filterMonth": "Mois",
+    "allOption": "Tous",
+    "disciplines": {
+      "all": "Toutes disciplines",
+      "road": "Route",
+      "trail": "Trail",
+      "ultra": "Ultra-Trail"
+    },
+    "distances": {
+      "all": "Toutes distances",
+      "10k": "10 km",
+      "half": "Semi-Marathon",
+      "marathon": "Marathon",
+      "ultra": "Ultra-Trail"
+    },
+    "saveEvent": "Suivre la course",
+    "savedEvent": "Course suivie",
+    "officialWebsite": "Site officiel",
+    "registerLink": "Inscription",
+    "resetFilters": "Réinitialiser",
+    "resultsCount_one": "{{count}} événement démo",
+    "resultsCount_other": "{{count}} événements démo",
+    "emptyState": "Aucun événement de démonstration ne correspond à vos filtres.",
+    "raceType": "Type de course",
+    "officialNoteTitle": "Note sur les liens officiels",
+    "backToEvents": "Retour au calendrier",
+    "notFoundTitle": "Événement introuvable",
+    "notFoundText": "Cette fiche course n'est pas disponible dans le calendrier démo."
+  },
+  "gearPage": {
+    "eyebrow": "CATALOGUE ÉQUIPEMENT",
+    "title": "Équipement & Technologie",
+    "subtitle": "Découvrez nos concepts de chaussures, montres GPS, textiles, casques, sacs trail et produits nutrition. Contenus démo clairement identifiés.",
+    "allCategories": "Tout l'équipement",
+    "searchPlaceholder": "Rechercher équipement, marque ou catégorie...",
+    "filterBrand": "Marque",
+    "allBrands": "Toutes les marques",
+    "filterPrice": "Prix",
+    "priceBands": {
+      "all": "Tous les prix",
+      "under100": "Moins de 100 €",
+      "100to200": "100 € – 200 €",
+      "over200": "Plus de 200 €"
+    },
+    "resetFilters": "Réinitialiser",
+    "emptyState": "Aucun équipement ne correspond à vos filtres.",
+    "compare": {
+      "add": "Comparer",
+      "selected": "Sélectionné",
+      "title": "Comparateur produits",
+      "subtitle": "Sélectionnez jusqu'à 3 produits pour comparer leurs caractéristiques côte à côte.",
+      "clear": "Vider la sélection",
+      "specLabel": "Caractéristique",
+      "brandLabel": "Marque",
+      "categoryLabel": "Catégorie",
+      "priceLabel": "Prix",
+      "maxReached": "Vous pouvez comparer jusqu'à 3 produits simultanément."
+    },
+    "prosTitle": "Points forts",
+    "consTitle": "Limites",
+    "manufacturerLink": "Site fabricant",
+    "categories": {
+      "shoes": "Chaussures route",
+      "trail_shoes": "Chaussures trail",
+      "watches": "Montres GPS",
+      "apparel": "Textiles",
+      "headphones": "Casques audio",
+      "accessories": "Accessoires",
+      "recovery": "Récupération",
+      "nutrition": "Produits nutrition"
+    },
+    "releaseLabel": "Sortie",
+    "specsTitle": "Caractéristiques (Démo)",
+    "saveProduct": "Enregistrer",
+    "savedProduct": "Enregistré",
+    "viewProduct": "Voir la fiche",
+    "backToGear": "Retour à l'équipement",
+    "demoBadge": "CONCEPT DÉMO",
+    "resultsCount_one": "{{count}} fiche démo",
+    "resultsCount_other": "{{count}} fiches démo",
+    "notFoundTitle": "Produit introuvable",
+    "notFoundText": "Cette fiche produit n'existe pas dans le catalogue démo."
+  },
+  "search": {
+    "title": "Rechercher sur PACE MAGAZINE",
+    "eyebrow": "RECHERCHE UNIFIÉE",
+    "subtitle": "Recherchez parmi les articles, événements et équipements de démonstration.",
+    "placeholder": "Essayez : marathon, carbone, trail, Garmin, nutrition...",
+    "resultsCount": "{{count}} résultats démo",
+    "noResults": "Aucun article, événement ou produit trouvé pour « {{query}} ».",
+    "suggestions": "Suggestions : marathon, carbone, trail, Garmin, nutrition",
+    "articlesGroup": "Articles",
+    "eventsGroup": "Événements",
+    "productsGroup": "Équipement & Produits",
+    "openFullSearch": "Ouvrir la page recherche"
+  },
+  "bookmarks": {
+    "eyebrow": "ARCHIVES PERSONNELLES",
+    "title": "Articles & Équipements enregistrés",
+    "subtitle": "Stockés localement dans votre navigateur via LocalStorage.",
+    "articlesTab": "Articles ({{count}})",
+    "productsTab": "Équipement ({{count}})",
+    "eventsTab": "Événements ({{count}})",
+    "emptyArticles": "Vous n'avez encore enregistré aucun article démo. Cliquez sur le signet d'un article pour le conserver ici.",
+    "emptyProducts": "Vous n'avez encore enregistré aucun équipement démo. Enregistrez une fiche pour la comparer plus tard.",
+    "emptyEvents": "Vous n'avez encore enregistré aucun événement. Cliquez sur le signet d'une course pour la suivre ici.",
+    "clearArticles": "Effacer articles",
+    "clearProducts": "Effacer équipement",
+    "clearEvents": "Effacer événements",
+    "clearAll": "Tout effacer",
+    "remove": "Retirer"
+  },
+  "notFound": {
+    "code": "404",
+    "eyebrow": "HORS PARCOURS",
+    "title": "Cette page ne figure pas sur l'itinéraire.",
+    "subtitle": "Le lien suivi est peut-être obsolète ou hors des routes de la Phase 02.",
+    "homeCta": "Retour à l'accueil",
+    "newsCta": "Voir les actualités"
+  },
+  "newsletter": {
+    "eyebrow": "LETTRE HEBDOMADAIRE",
+    "title": "La grande lecture du dimanche.",
+    "subtitle": "Inscription newsletter de démonstration (frontend uniquement — aucun e-mail n'est envoyé ni stocké à distance).",
+    "placeholder": "coureur@exemple.fr",
+    "button": "S'abonner",
+    "success": "Démo confirmée : {{email}} enregistré localement pour cet aperçu.",
+    "invalid": "Veuillez saisir une adresse e-mail valide."
+  },
+  "footer": {
+    "tagline": "Journalisme international indépendant dédié à la course sur route, au trail, à la technologie, à l'entraînement et à la culture running.",
+    "sectionsTitle": "Rubriques",
+    "magazineTitle": "Explorer",
+    "legalTitle": "Éditorial & Légal",
+    "links": {
+      "about": "À propos",
+      "contact": "Contact",
+      "editorialPolicy": "Charte éditoriale",
+      "privacy": "Confidentialité",
+      "terms": "Conditions d'utilisation",
+      "copyright": "Droits & attribution",
+      "corrections": "Corrections",
+      "affiliate": "Affiliation"
+    },
+    "privacy": "Mention de démonstration",
+    "demoDisclaimer": "La Phase 02 de PACE MAGAZINE présente des contenus de démonstration clairement identifiés. Aucun flux RSS, base de données ou API externe n'est connecté.",
+    "copyright": "© {{year}} PACE MAGAZINE. Tous droits réservés.",
+    "phase": "Phase 02 · Édition multi-pages"
+  }
+}

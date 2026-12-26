@@ -1,0 +1,50 @@
+name: CI — Quality Assurance & SSG Build
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'src/data/pendingArticles.json'
+      - '**.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Typecheck, Lint, Test & SSG Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js from .nvmrc
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+
+      - name: Install dependencies cleanly
+        run: npm ci
+
+      - name: TypeScript strict validation
+        run: npm run typecheck
+
+      - name: ESLint checks
+        run: npm run lint
+
+      - name: Run automated tests (Vitest)
+        run: npm test
+
+      - name: Build production bundle, SSG HTML & verify dist/
+        run: npm run build

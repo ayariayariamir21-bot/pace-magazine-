@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #111111;
+  --color-paper: #f3f3f0;
+  --color-surface: #ffffff;
+  --color-accent: #f36b32;
+  --color-accent-dark: #d9551e;
+  --color-muted: #777777;
+  --color-rule: #deded9;
+  --color-rule-dark: #2a2a2a;
+
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-condensed: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root {
+  --pace-black: #111111;
+  --pace-white: #ffffff;
+  --pace-orange: #f36b32;
+  --pace-orange-hover: #d9551e;
+  --pace-bg: #f3f3f0;
+  --pace-text-secondary: #777777;
+  --pace-border: #deded9;
+  --pace-border-dark: #2a2a2a;
+  --pace-container-max: 1440px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--pace-bg);
+    color: var(--pace-black);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--pace-bg);
+    color: var(--pace-black);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--pace-orange);
+    color: var(--pace-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--pace-orange);
+    outline-offset: 2px;
+  }
+}
+
+.editorial-container {
+  width: 100%;
+  max-width: var(--pace-container-max);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .editorial-container {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .editorial-container {
+    padding-inline: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .editorial-container {
+    padding-inline: 3.5rem;
+  }
+}
+
+.editorial-rule {
+  border-color: var(--pace-border);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--pace-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5c5be;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pace-black);
+}

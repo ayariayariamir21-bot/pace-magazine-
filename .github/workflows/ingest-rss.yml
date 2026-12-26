@@ -1,0 +1,39 @@
+name: Automated RSS Collection Pipeline
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-pending:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js from .nvmrc
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+
+      - name: Run RSS collection into pending queue
+        run: npm run ingest:rss
+
+      - name: Validate pendingArticles.json syntax
+        run: node -e "const fs = require('fs'); const data = JSON.parse(fs.readFileSync('src/data/pendingArticles.json', 'utf8')); if (!Array.isArray(data.articles)) throw new Error('Invalid pendingArticles.json structure');"
+
+      - name: Commit pending queue updates only (never auto-publish)
+        run: |
+          if [ -n "$(git status --porcelain src/data/pendingArticles.json)" ]; then
+            git config user.name "pace-rss-bot"
+            git config user.email "bot@pace-magazine.local"
+            git add src/data/pendingArticles.json
+            git commit -m "chore(editorial): update pending RSS review queue"
+            git push
+          else
+            echo "No new RSS entries detected. Skipping commit."
+          fi

@@ -1,0 +1,1273 @@
+{
+  "generatedAt": "2026-12-26T06:26:33.971Z",
+  "summaries": [
+    {
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "rssUrl": "https://www.irunfar.com/feed",
+      "status": "ok",
+      "rawCount": 5,
+      "addedToQueue": 5
+    },
+    {
+      "sourceId": "dcrainmaker",
+      "sourceName": "DC Rainmaker",
+      "rssUrl": "https://www.dcrainmaker.com/feed",
+      "status": "ok",
+      "rawCount": 8,
+      "addedToQueue": 5
+    },
+    {
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "rssUrl": "https://athleticsweekly.com/feed",
+      "status": "ok",
+      "rawCount": 8,
+      "addedToQueue": 5
+    },
+    {
+      "sourceId": "distances-plus",
+      "sourceName": "Distances+",
+      "rssUrl": "https://distances.plus/feed/",
+      "status": "ok",
+      "rawCount": 5,
+      "addedToQueue": 5
+    },
+    {
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "rssUrl": "https://believeintherun.com/feed/",
+      "status": "ok",
+      "rawCount": 12,
+      "addedToQueue": 5
+    },
+    {
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "rssUrl": "https://runningmagazine.ca/feed/",
+      "status": "ok",
+      "rawCount": 9,
+      "addedToQueue": 5
+    }
+  ],
+  "articles": [
+    {
+      "id": "rss-irunfar-dyo1ax",
+      "slug": "irunfar-pleasurable-void-a-film-about-presence-and-calm-dyo1",
+      "category": "trail",
+      "title": {
+        "en": "‘Pleasurable Void:’ A Film About Presence and Calm",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "A six-minute visual escape to Finland to appreciate slowing down and embracing the moment. ‘Pleasurable Void:’ A Film About Presence and Calm by Eszter Horanyi.",
+        "fr": ""
+      },
+      "author": "Eszter Horanyi",
+      "publishedAt": "2026-12-25",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "‘Pleasurable Void:’ A Film About Presence and Calm",
+        "fr": "‘Pleasurable Void:’ A Film About Presence and Calm"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/pleasurable-void-film-review",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "A six-minute visual escape to Finland to appreciate slowing down and embracing the moment. ‘Pleasurable Void:’ A Film About Presence and Calm by Eszter Horanyi.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2r7",
+      "slug": "athletics-weekly-clarence-munyai-south-africa-s-200m-record-holder-dies-aged-28-h9i2",
+      "category": "news",
+      "title": {
+        "en": "Clarence Munyai, South Africa's 200m record-holder, dies aged 28",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "The South African sprinter had a best of 19.69 and is in the top 20 on the 200m all-time list.",
+        "fr": ""
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-25",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Clarence Munyai, South Africa's 200m record-holder, dies aged 28",
+        "fr": "Clarence Munyai, South Africa's 200m record-holder, dies aged 28"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/clarence-munyai-south-africas-200m-record-holder-dies-aged-28-1040014599/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "The South African sprinter had a best of 19.69 and is in the top 20 on the 200m all-time list.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2mv",
+      "slug": "athletics-weekly-2026-review-the-best-of-the-speed-events-h9i2",
+      "category": "gear",
+      "title": {
+        "en": "2026 review: the best of the speed events",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Two world records in one night in Zurich, a hurdles world record at the NCAA Championships and four European golds",
+        "fr": ""
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2026 review: the best of the speed events",
+        "fr": "2026 review: the best of the speed events"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/2026-review-the-best-of-the-speed-events-1040014548/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Two world records in one night in Zurich, a hurdles world record at the NCAA Championships and four European golds",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-14gmge7",
+      "slug": "believe-in-the-run-we-like-the-mizuno-hyperwarp-pacer-but-it-has-one-serious-flaw-14gm",
+      "category": "gear",
+      "title": {
+        "en": "We like the Mizuno Hyperwarp Pacer, but it has one serious flaw",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": ""
+      },
+      "author": "Kaleb Kabakjian",
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "We like the Mizuno Hyperwarp Pacer, but it has one serious flaw",
+        "fr": "We like the Mizuno Hyperwarp Pacer, but it has one serious flaw"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pacer-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9pd4",
+      "slug": "canadian-running-how-not-to-be-an-insufferable-runner-over-the-holidays-1yy9",
+      "category": "news",
+      "title": {
+        "en": "How not to be an insufferable runner over the holidays",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "A little festive etiquette goes a long way",
+        "fr": ""
+      },
+      "author": "Sarah Sussman",
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "How not to be an insufferable runner over the holidays",
+        "fr": "How not to be an insufferable runner over the holidays"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/sections/training/how-not-to-be-an-insufferable-runner-over-the-holidays/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "A little festive etiquette goes a long way",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9pc4",
+      "slug": "canadian-running-ioc-quietly-tightens-restrictions-on-female-athlete-eligibility-1yy9",
+      "category": "news",
+      "title": {
+        "en": "IOC quietly tightens restrictions on female athlete eligibility",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "The updated guide outlines the sports governing body's revised criteria for female-category events and establishes a framework for biological testing of athletes",
+        "fr": ""
+      },
+      "author": "Hayden West",
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "IOC quietly tightens restrictions on female athlete eligibility",
+        "fr": "IOC quietly tightens restrictions on female athlete eligibility"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/ioc-quietly-tightens-restrictions-on-female-athlete-eligibility/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "The updated guide outlines the sports governing body's revised criteria for female-category events and establishes a framework for biological testing of athletes",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9oh9",
+      "slug": "canadian-running-how-to-get-your-strava-year-in-sport-for-free-1yy9",
+      "category": "news",
+      "title": {
+        "en": "How to get your Strava Year in Sport for free",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "The platform's recap requires a paid subscription, but no-cost alternatives generate shareable graphics from your existing activity data",
+        "fr": ""
+      },
+      "author": "Sarah Sussman",
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "How to get your Strava Year in Sport for free",
+        "fr": "How to get your Strava Year in Sport for free"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/how-to-get-your-strava-year-in-sport-for-free/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "The platform's recap requires a paid subscription, but no-cost alternatives generate shareable graphics from your existing activity data",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-irunfar-dyo0og",
+      "slug": "irunfar-mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races-dyo0",
+      "category": "gear",
+      "title": {
+        "en": "Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Your questions, our coach's answers. This is our Ask the Pro monthly column. Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races by Gabe Joyes.",
+        "fr": ""
+      },
+      "author": "Gabe Joyes",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races",
+        "fr": "Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "Your questions, our coach's answers. This is our Ask the Pro monthly column. Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races by Gabe Joyes.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-dcrainmaker-rd7zum",
+      "slug": "dcrainmaker-the-massive-2026-sportswatch-year-in-review-with-desfit-rd7z",
+      "category": "gear",
+      "title": {
+        "en": "The Massive 2026 Sportswatch Year in Review with DesFit",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "It’s the end of December—and you know what that means: It’s time for the annual (and always sprawling) - Sportswatch Year in Review video! This marks the 8th year in a row for this annual video, where Des of DesFit, … Read More Here →",
+        "fr": ""
+      },
+      "author": "DC Rainmaker",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "The Massive 2026 Sportswatch Year in Review with DesFit",
+        "fr": "The Massive 2026 Sportswatch Year in Review with DesFit"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "dcrainmaker",
+      "sourceName": "DC Rainmaker",
+      "originalUrl": "https://www.dcrainmaker.com/2026/12/massive-2026-sportswatch-year-review-desfit.html",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (DC Rainmaker)",
+            "fr": "Résumé éditorial (DC Rainmaker)"
+          },
+          "paragraphs": [
+            {
+              "en": "It’s the end of December—and you know what that means: It’s time for the annual (and always sprawling) - Sportswatch Year in Review video! This marks the 8th year in a row for this annual video, where Des of DesFit, … Read More Here →",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2r4",
+      "slug": "athletics-weekly-national-athletics-league-returns-to-scotland-in-2027-h9i2",
+      "category": "news",
+      "title": {
+        "en": "National Athletics League returns to Scotland in 2027",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "The Premiership heads north of the border for the first time in four years, while the second tier gets under",
+        "fr": ""
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "National Athletics League returns to Scotland in 2027",
+        "fr": "National Athletics League returns to Scotland in 2027"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/meetings/national-athletics-league-returns-to-scotland-in-2027-1040014596/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "The Premiership heads north of the border for the first time in four years, while the second tier gets under",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2qa",
+      "slug": "athletics-weekly-alfie-manthorpe-you-ve-got-to-live-like-a-2-04-runner-to-run-2-04-h9i2",
+      "category": "marathons",
+      "title": {
+        "en": "Alfie Manthorpe: \"You've got to live like a 2:04 runner to run 2:04\"",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "The British distance runner discusses his 2:09:57 marathon in Valencia, insights into his training block and why he wants to",
+        "fr": ""
+      },
+      "author": "Tim Adams",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Alfie Manthorpe: \"You've got to live like a 2:04 runner to run 2:04\"",
+        "fr": "Alfie Manthorpe: \"You've got to live like a 2:04 runner to run 2:04\""
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/alfie-manthorpe-youve-got-to-live-like-a-204-runner-to-run-204-1040014587/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "The British distance runner discusses his 2:09:57 marathon in Valencia, insights into his training block and why he wants to",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2r0",
+      "slug": "athletics-weekly-kenyan-dopers-could-face-up-to-three-years-in-prison-under-new-law-h9i2",
+      "category": "news",
+      "title": {
+        "en": "Kenyan dopers could face up to three years in prison under new law",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "The Kenyan government has introduced new anti-doping laws in an attempt to crack down on athletes who dope and the",
+        "fr": ""
+      },
+      "author": "Tim Adams",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Kenyan dopers could face up to three years in prison under new law",
+        "fr": "Kenyan dopers could face up to three years in prison under new law"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/kenyan-dopers-could-face-up-to-three-years-in-prison-under-new-law-1040014592/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "The Kenyan government has introduced new anti-doping laws in an attempt to crack down on athletes who dope and the",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-p2tgor",
+      "slug": "believe-in-the-run-topo-athletic-mtn-5-review-new-name-same-great-shoe-p2tg",
+      "category": "gear",
+      "title": {
+        "en": "Topo Athletic MTN 5 Review: New name, same great shoe",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": ""
+      },
+      "author": "Alex Elizabeth",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Topo Athletic MTN 5 Review: New name, same great shoe",
+        "fr": "Topo Athletic MTN 5 Review: New name, same great shoe"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/topo-athletic-mtn-5-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9okq",
+      "slug": "canadian-running-best-canadian-running-moments-of-2026-1yy9",
+      "category": "news",
+      "title": {
+        "en": "Best Canadian running moments of 2026",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "It was a year of national records, world leads, World Championship qualification and more for Canadian stars, making it no easy task to narrow down our favourite performances",
+        "fr": ""
+      },
+      "author": "Hayden West",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Best Canadian running moments of 2026",
+        "fr": "Best Canadian running moments of 2026"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/best-canadian-running-moments-of-2026/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "It was a year of national records, world leads, World Championship qualification and more for Canadian stars, making it no easy task to narrow down our favourite performances",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9p7r",
+      "slug": "canadian-running-hockey-canada-selects-ottawa-lions-sprinter-for-its-world-championship-r-1yy9",
+      "category": "news",
+      "title": {
+        "en": "Hockey Canada selects Ottawa Lions sprinter for its World Championship roster",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Track athlete Chloë Martineau has been selected to represent Canada on ice",
+        "fr": ""
+      },
+      "author": "Will Kennedy",
+      "publishedAt": "2026-12-23",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Hockey Canada selects Ottawa Lions sprinter for its World Championship roster",
+        "fr": "Hockey Canada selects Ottawa Lions sprinter for its World Championship roster"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/hockey-canada-selects-ottawa-lions-sprinter-for-its-world-championship-roster/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Track athlete Chloë Martineau has been selected to represent Canada on ice",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-irunfar-dyniux",
+      "slug": "irunfar-hoka-torrent-5-review-dyni",
+      "category": "trail",
+      "title": {
+        "en": "Hoka Torrent 5 Review",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "An in-depth review of the Hoka Torrent 5 trail running shoe. Hoka Torrent 5 Review by Alli Miles.",
+        "fr": ""
+      },
+      "author": "Alli Miles",
+      "publishedAt": "2026-12-22",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Hoka Torrent 5 Review",
+        "fr": "Hoka Torrent 5 Review"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/hoka-torrent-5-review",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "An in-depth review of the Hoka Torrent 5 trail running shoe. Hoka Torrent 5 Review by Alli Miles.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-au2g1u",
+      "slug": "believe-in-the-run-brooks-surprised-us-at-tre-2026-and-we-can-t-wait-for-2027-au2g",
+      "category": "gear",
+      "title": {
+        "en": "Brooks surprised us at TRE 2026 (And we can't wait for 2027)",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": ""
+      },
+      "author": "Ryan Haines",
+      "publishedAt": "2026-12-22",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Brooks surprised us at TRE 2026 (And we can't wait for 2027)",
+        "fr": "Brooks surprised us at TRE 2026 (And we can't wait for 2027)"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/brooks-tre-2026-previews/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-irunfar-dyo0no",
+      "slug": "irunfar-racing-mind-tara-dower-s-2026-western-states-hardrock-double-film-dyo0",
+      "category": "trail",
+      "title": {
+        "en": "‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Every athlete has a racing mind, but Tara Dower shares her openly in this new film. ‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film by Maggie Guterl.",
+        "fr": ""
+      },
+      "author": "Maggie Guterl",
+      "publishedAt": "2026-12-21",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film",
+        "fr": "‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/racing-mind-film-review-tara-dower",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "Every athlete has a racing mind, but Tara Dower shares her openly in this new film. ‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film by Maggie Guterl.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-1oyq0tg",
+      "slug": "believe-in-the-run-as-runners-10-things-we-don-t-want-for-christmas-1oyq",
+      "category": "gear",
+      "title": {
+        "en": "As Runners, 10 Things We DON'T Want for Christmas",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": ""
+      },
+      "author": "Robbe Reddinger",
+      "publishedAt": "2026-12-21",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "As Runners, 10 Things We DON'T Want for Christmas",
+        "fr": "As Runners, 10 Things We DON'T Want for Christmas"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/articles/as-runners-10-things-we-don-t-want-for-christmas",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-s678dj",
+      "slug": "believe-in-the-run-we-like-the-asics-gel-nimbus-29-but-we-re-also-kind-of-confused-s678",
+      "category": "gear",
+      "title": {
+        "en": "We like the Asics Gel-Nimbus 29, but we're also kind of confused",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": ""
+      },
+      "author": "Karl Fernandez",
+      "publishedAt": "2026-12-21",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "We like the Asics Gel-Nimbus 29, but we're also kind of confused",
+        "fr": "We like the Asics Gel-Nimbus 29, but we're also kind of confused"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/asics-gel-nimbus-29-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-dcrainmaker-rd7ztl",
+      "slug": "dcrainmaker-suunto-launches-site-to-import-competitor-files-rd7z",
+      "category": "technology",
+      "title": {
+        "en": "Suunto Launches Site to Import Competitor Files",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "There’s no faster way to my data-driven heart than to announce you’ve launched a tool to import your competitors' files. Over the past decade+, any time one of these things launches, I immediately open up a tab to see how … Read More Here →",
+        "fr": ""
+      },
+      "author": "DC Rainmaker",
+      "publishedAt": "2026-12-09",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Suunto Launches Site to Import Competitor Files",
+        "fr": "Suunto Launches Site to Import Competitor Files"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "dcrainmaker",
+      "sourceName": "DC Rainmaker",
+      "originalUrl": "https://www.dcrainmaker.com/2026/12/suunto-launches-fit-file-import-tool.html",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (DC Rainmaker)",
+            "fr": "Résumé éditorial (DC Rainmaker)"
+          },
+          "paragraphs": [
+            {
+              "en": "There’s no faster way to my data-driven heart than to announce you’ve launched a tool to import your competitors' files. Over the past decade+, any time one of these things launches, I immediately open up a tab to see how … Read More Here →",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-dcrainmaker-rd7z4o",
+      "slug": "dcrainmaker-garmin-forerunner-170-in-depth-review-worth-it-rd7z",
+      "category": "technology",
+      "title": {
+        "en": "Garmin Forerunner 170 In-Depth Review: Worth It?",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "It’s been some 7 months since the Garmin Forerunner 170 came out alongside the Forerunner 70. Both watches had a near-identical list of core features, but the Forerunner 170 added a music option, as well as contactless payments, a barometric … Read More Here →",
+        "fr": ""
+      },
+      "author": "DC Rainmaker",
+      "publishedAt": "2026-12-08",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Garmin Forerunner 170 In-Depth Review: Worth It?",
+        "fr": "Garmin Forerunner 170 In-Depth Review: Worth It?"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "dcrainmaker",
+      "sourceName": "DC Rainmaker",
+      "originalUrl": "https://www.dcrainmaker.com/2026/12/garmin-forerunner-170-music-depth-review-worth.html",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (DC Rainmaker)",
+            "fr": "Résumé éditorial (DC Rainmaker)"
+          },
+          "paragraphs": [
+            {
+              "en": "It’s been some 7 months since the Garmin Forerunner 170 came out alongside the Forerunner 70. Both watches had a near-identical list of core features, but the Forerunner 170 added a music option, as well as contactless payments, a barometric … Read More Here →",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-distances-plus-1r5kn2m",
+      "slug": "distances-plus-trail-running-awards-2026-ben-dhiman-et-tove-alexandersson-sacres-athlet-1r5k",
+      "category": "trail",
+      "title": {
+        "en": "",
+        "fr": "TRAIL RUNNING AWARDS 2026: BEN DHIMAN ET TOVE ALEXANDERSSON SACRÉS ATHLÈTES DE L’ANNÉE"
+      },
+      "excerpt": {
+        "en": "",
+        "fr": "La 3e édition des Trail Running Awards s’est tenue mercredi 2 décembre 2026 à l’Impérial Palace d’Annecy, devant 300 spectateurs. Dix prix ont été remis par Mile & Stone, organisateur de la soirée, dont Distances+ est média partenaire. LE PALMARÈS COMPLET…"
+      },
+      "author": "La rédaction",
+      "publishedAt": "2026-12-06",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "TRAIL RUNNING AWARDS 2026: BEN DHIMAN ET TOVE ALEXANDERSSON SACRÉS ATHLÈTES DE L’ANNÉE",
+        "fr": "TRAIL RUNNING AWARDS 2026: BEN DHIMAN ET TOVE ALEXANDERSSON SACRÉS ATHLÈTES DE L’ANNÉE"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "fr",
+      "sourceId": "distances-plus",
+      "sourceName": "Distances+",
+      "originalUrl": "https://distances.plus/communaute/trail-running-awards-2026-ben-dhiman-tove-alexandersson-prix/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Distances+)",
+            "fr": "Résumé éditorial (Distances+)"
+          },
+          "paragraphs": [
+            {
+              "en": "",
+              "fr": "La 3e édition des Trail Running Awards s’est tenue mercredi 2 décembre 2026 à l’Impérial Palace d’Annecy, devant 300 spectateurs. Dix prix ont été remis par Mile & Stone, organisateur de la soirée, dont Distances+ est média partenaire. LE PALMARÈS COMPLET…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-distances-plus-1r5kn1s",
+      "slug": "distances-plus-trail-running-awards-qui-succedera-a-jim-walmsley-et-ruth-croft-1r5k",
+      "category": "trail",
+      "title": {
+        "en": "",
+        "fr": "Trail Running Awards: qui succédera à Jim Walmsley et Ruth Croft?"
+      },
+      "excerpt": {
+        "en": "",
+        "fr": "La 3e édition des Trail Running Awards, organisée par Mile & Stone, se tient ce mercredi 2 décembre 2026 à l’Impérial Palace d’Annecy. L’an dernier, Ruth Croft (Adidas) et Jim Walmsley (Hoka), mais aussi Axelle Gachet-Mollaret (La Sportiva) et Rémi Bonnet…"
+      },
+      "author": "La rédaction",
+      "publishedAt": "2026-12-02",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Trail Running Awards: qui succédera à Jim Walmsley et Ruth Croft?",
+        "fr": "Trail Running Awards: qui succédera à Jim Walmsley et Ruth Croft?"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "fr",
+      "sourceId": "distances-plus",
+      "sourceName": "Distances+",
+      "originalUrl": "https://distances.plus/communaute/trail-running-awards-qui-succedera-a-jim-walmsley-et-ruth-croft/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Distances+)",
+            "fr": "Résumé éditorial (Distances+)"
+          },
+          "paragraphs": [
+            {
+              "en": "",
+              "fr": "La 3e édition des Trail Running Awards, organisée par Mile & Stone, se tient ce mercredi 2 décembre 2026 à l’Impérial Palace d’Annecy. L’an dernier, Ruth Croft (Adidas) et Jim Walmsley (Hoka), mais aussi Axelle Gachet-Mollaret (La Sportiva) et Rémi Bonnet…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-dcrainmaker-rd7vf5",
+      "slug": "dcrainmaker-every-cyber-monday-sports-tech-deal-still-live-the-big-list-rd7v",
+      "category": "technology",
+      "title": {
+        "en": "Every Cyber Monday Sports Tech Deal Still Live – The Big List!",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "It's that time of year again. Most brands have already put out their best deals of the year! Virtually everything is now announced, and really the only wildcard here is if Uncle Amazon decides to randomly discount something for a … Read More Here →",
+        "fr": ""
+      },
+      "author": "DC Rainmaker",
+      "publishedAt": "2026-11-30",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Every Cyber Monday Sports Tech Deal Still Live – The Big List!",
+        "fr": "Every Cyber Monday Sports Tech Deal Still Live – The Big List!"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "dcrainmaker",
+      "sourceName": "DC Rainmaker",
+      "originalUrl": "https://www.dcrainmaker.com/2026/11/black-friday-sports-tech-deals.html",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (DC Rainmaker)",
+            "fr": "Résumé éditorial (DC Rainmaker)"
+          },
+          "paragraphs": [
+            {
+              "en": "It's that time of year again. Most brands have already put out their best deals of the year! Virtually everything is now announced, and really the only wildcard here is if Uncle Amazon decides to randomly discount something for a … Read More Here →",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-dcrainmaker-rd7yba",
+      "slug": "dcrainmaker-fit-file-podcast-time-to-catch-up-part-2-garmin-coros-suunto-and-more-rd7y",
+      "category": "technology",
+      "title": {
+        "en": "FIT File Podcast: Time to Catch Up Part 2…Garmin, COROS, Suunto, and More!",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "In this episode, we cover the rest of the watches from our watch season extravaganza/catch-up. From Garmin, Suunto, Amazfit, COROS, and Google. 0:00 Amazfit T-Rex Dual Solar Review 9:25 COROS Pace 4 Pro 13:29 Garmin MARQ Gen 3 26:04 Garmin … Read More Here →",
+        "fr": ""
+      },
+      "author": "DC Rainmaker",
+      "publishedAt": "2026-11-29",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "FIT File Podcast: Time to Catch Up Part 2…Garmin, COROS, Suunto, and More!",
+        "fr": "FIT File Podcast: Time to Catch Up Part 2…Garmin, COROS, Suunto, and More!"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "dcrainmaker",
+      "sourceName": "DC Rainmaker",
+      "originalUrl": "https://www.dcrainmaker.com/2026/11/podcast-garmin-suunto.html",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (DC Rainmaker)",
+            "fr": "Résumé éditorial (DC Rainmaker)"
+          },
+          "paragraphs": [
+            {
+              "en": "In this episode, we cover the rest of the watches from our watch season extravaganza/catch-up. From Garmin, Suunto, Amazfit, COROS, and Google. 0:00 Amazfit T-Rex Dual Solar Review 9:25 COROS Pace 4 Pro 13:29 Garmin MARQ Gen 3 26:04 Garmin … Read More Here →",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-distances-plus-1r5kn0y",
+      "slug": "distances-plus-voici-les-favoris-de-la-diagonale-des-fous-2026-1r5k",
+      "category": "trail",
+      "title": {
+        "en": "",
+        "fr": "Voici les favoris de la Diagonale des fous 2026"
+      },
+      "excerpt": {
+        "en": "",
+        "fr": "Le départ de la Diagonale des fous va être donné ce jeudi 15 octobre 2026 à 22 h, heure de La Réunion, soit 20 h en métropole. Retrouvez ci-dessous les favoris de cette course longue de 181 km et 10 200 m D+. De nombreux athlètes élites vont prendre le départ…"
+      },
+      "author": "La rédaction",
+      "publishedAt": "2026-10-15",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Voici les favoris de la Diagonale des fous 2026",
+        "fr": "Voici les favoris de la Diagonale des fous 2026"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "fr",
+      "sourceId": "distances-plus",
+      "sourceName": "Distances+",
+      "originalUrl": "https://distances.plus/athletes/les-favoris-de-la-diagonale-des-fous/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Distances+)",
+            "fr": "Résumé éditorial (Distances+)"
+          },
+          "paragraphs": [
+            {
+              "en": "",
+              "fr": "Le départ de la Diagonale des fous va être donné ce jeudi 15 octobre 2026 à 22 h, heure de La Réunion, soit 20 h en métropole. Retrouvez ci-dessous les favoris de cette course longue de 181 km et 10 200 m D+. De nombreux athlètes élites vont prendre le départ…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-distances-plus-1r5kn03",
+      "slug": "distances-plus-diagonale-des-fous-en-reconnaissance-sur-le-parcours-1r5k",
+      "category": "trail",
+      "title": {
+        "en": "",
+        "fr": "Diagonale des fous: en reconnaissance sur le parcours"
+      },
+      "excerpt": {
+        "en": "",
+        "fr": "Distances+ est à La Réunion pour vous faire vivre la 34e édition de la Diagonale des fous, longue de 181 km et 10 200 m D+ cette année, soit, sur le papier, la plus longue édition jamais proposée. Le départ sera donné jeudi 15 octobre à 22 h, heure locale.…"
+      },
+      "author": "La rédaction",
+      "publishedAt": "2026-10-14",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Diagonale des fous: en reconnaissance sur le parcours",
+        "fr": "Diagonale des fous: en reconnaissance sur le parcours"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "fr",
+      "sourceId": "distances-plus",
+      "sourceName": "Distances+",
+      "originalUrl": "https://distances.plus/entrainement/diagonale-des-fous-la-reunion/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Distances+)",
+            "fr": "Résumé éditorial (Distances+)"
+          },
+          "paragraphs": [
+            {
+              "en": "",
+              "fr": "Distances+ est à La Réunion pour vous faire vivre la 34e édition de la Diagonale des fous, longue de 181 km et 10 200 m D+ cette année, soit, sur le papier, la plus longue édition jamais proposée. Le départ sera donné jeudi 15 octobre à 22 h, heure locale.…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-distances-plus-1r5kmz0",
+      "slug": "distances-plus-le-team-salomon-reprend-la-tete-du-classement-mondial-des-equipes-de-tra-1r5k",
+      "category": "trail",
+      "title": {
+        "en": "",
+        "fr": "Le team Salomon reprend la tête du classement mondial des équipes de trail"
+      },
+      "excerpt": {
+        "en": "",
+        "fr": "L’équipe Salomon reprend la tête du classement mondial des teams de trail. Quatre mois après la précédente édition de notre baromètre international, la marque d’origine française devance désormais Hoka selon les deux indicateurs de performance utilisés:…"
+      },
+      "author": "La rédaction",
+      "publishedAt": "2026-10-12",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Le team Salomon reprend la tête du classement mondial des équipes de trail",
+        "fr": "Le team Salomon reprend la tête du classement mondial des équipes de trail"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "fr",
+      "sourceId": "distances-plus",
+      "sourceName": "Distances+",
+      "originalUrl": "https://distances.plus/communaute/trail-running-classement-international-teams-trail-mai-octobre-2026/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Distances+)",
+            "fr": "Résumé éditorial (Distances+)"
+          },
+          "paragraphs": [
+            {
+              "en": "",
+              "fr": "L’équipe Salomon reprend la tête du classement mondial des teams de trail. Quatre mois après la précédente édition de notre baromètre international, la marque d’origine française devance désormais Hoka selon les deux indicateurs de performance utilisés:…"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Cloudflare Pages redirects — Phase 07.3
+# No blanket `/* /index.html 200` catch-all so unknown URLs return a true HTTP 404 via dist/404.html.
+# Explicit rewrites strictly for client-only noindex utility routes:
+/search /index.html 200
+/search/ /index.html 200
+/bookmarks /index.html 200
+/bookmarks/ /index.html 200
+
+# Canonical category alias redirect
+/category/marathon /category/marathons 301

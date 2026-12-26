@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-26T06:37:59.850Z",
+  "articles": [
+    {
+      "id": "rss-irunfar-dynjh8",
+      "slug": "irunfar-osprey-dyna-pro-10-run-hydration-vest-review-dynj",
+      "category": "gear",
+      "title": {
+        "en": "Osprey Dyna Pro 10 Run Hydration Vest Review",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "An in-depth review of the Osprey Dyna Pro 10 Run Hydration Vest. Osprey Dyna Pro 10 Run Hydration Vest Review by Alli Miles.",
+        "fr": ""
+      },
+      "author": "Alli Miles",
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-26T06:26:33.971Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Osprey Dyna Pro 10 Run Hydration Vest Review",
+        "fr": "Osprey Dyna Pro 10 Run Hydration Vest Review"
+      },
+      "isDemo": false,
+      "status": "verified",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/osprey-dyna-pro-10-run-hydration-vest-review",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "An in-depth review of the Osprey Dyna Pro 10 Run Hydration Vest. Osprey Dyna Pro 10 Run Hydration Vest Review by Alli Miles.",
+              "fr": ""
+            }
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-26T06:37:59.850Z"
+    }
+  ]
+}

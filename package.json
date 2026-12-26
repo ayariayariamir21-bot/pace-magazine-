@@ -1,0 +1,66 @@
+{
+  "name": "pace-magazine",
+  "version": "1.0.0",
+  "description": "PACE MAGAZINE — International Digital Running Magazine (Phase 01)",
+  "scripts": {
+    "dev": "vite",
+    "seo:sitemap": "node scripts/generate-sitemap.mjs",
+    "pwa:icons": "node scripts/generate-pwa-icons.mjs",
+    "pwa:version": "node scripts/version-sw.mjs",
+    "ssg:build": "vite build --ssr src/entry-server.tsx --outDir dist-server && node scripts/prerender.mjs",
+    "verify:dist": "node scripts/verify-dist.mjs",
+    "readiness:check": "node scripts/check-production-readiness.mjs",
+    "readiness:production": "node scripts/check-production-readiness.mjs --strict",
+    "build": "npm run seo:sitemap && npm run pwa:version && tsc -b && vite build && npm run ssg:build && npm run verify:dist",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "ingest:rss": "node scripts/ingest-rss.mjs",
+    "editorial:approve": "node scripts/publish-article.mjs approve",
+    "editorial:reject": "node scripts/publish-article.mjs reject",
+    "editorial:sync": "node scripts/publish-article.mjs sync",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "running",
+    "magazine",
+    "react",
+    "vite",
+    "tailwind"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0 <25.0.0"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "i18next": "^27.2.17",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.5",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.1",
+    "jsdom": "^29.1.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

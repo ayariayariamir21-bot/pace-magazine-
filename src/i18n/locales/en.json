@@ -1,0 +1,307 @@
+{
+  "brand": {
+    "name": "PACE",
+    "suffix": "MAGAZINE",
+    "fullName": "PACE MAGAZINE",
+    "slogan": "THE WORLD OF RUNNING. ONE DESTINATION."
+  },
+  "announcement": {
+    "badge": "DEMO EDITION",
+    "message": "Phase 02 preview — Multi-page editorial experience with clearly labeled demonstration content.",
+    "cta": "Browse Archive"
+  },
+  "nav": {
+    "home": "Home",
+    "news": "News",
+    "marathons": "Marathons",
+    "events": "Events",
+    "gear": "Gear",
+    "training": "Training",
+    "trail": "Trail",
+    "nutrition": "Nutrition",
+    "technology": "Technology",
+    "search": "Search",
+    "searchPlaceholder": "Search demo stories, events, gear...",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "closeSearch": "Close search",
+    "bookmarks": "Saved",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to main content",
+    "offlineBanner": "You are currently offline. Viewing cached content."
+  },
+  "hero": {
+    "kicker": "COVER STORY · DEMO",
+    "readStory": "Read Story",
+    "saveStory": "Save",
+    "savedStory": "Saved",
+    "latestBriefs": "Dispatch",
+    "minRead": "{{count}} min read",
+    "demoBadge": "DEMO CONTENT"
+  },
+  "sections": {
+    "latestNews": {
+      "eyebrow": "THE DISPATCH",
+      "title": "Latest Running News",
+      "subtitle": "International competitions, road racing, trail stories, gear launches, and training science — curated demo edition.",
+      "viewAll": "View Full Archive",
+      "allCategories": "All",
+      "emptyState": "No demo stories match this filter."
+    },
+    "events": {
+      "eyebrow": "RACE CALENDAR",
+      "title": "Featured Marathons & Trail Events",
+      "subtitle": "Key fixtures across the road and mountain calendar. Dates and registration statuses are illustrative demo entries.",
+      "viewAll": "Full Calendar",
+      "viewDetails": "Event Brief",
+      "elevation": "Elev. Gain",
+      "distance": "Distance",
+      "status": {
+        "open": "Entries Open (Demo)",
+        "upcoming": "Upcoming (Demo)",
+        "lottery": "Lottery Soon (Demo)"
+      }
+    },
+    "gear": {
+      "eyebrow": "EQUIPMENT LAB",
+      "title": "Featured Running Gear",
+      "subtitle": "Concept running shoes, GPS watches, apparel, and nutrition packs — demo catalog entries.",
+      "viewAll": "Explore Gear"
+    },
+    "categories": {
+      "eyebrow": "EDITORIAL PILLARS",
+      "title": "Explore by Category",
+      "subtitle": "Seven dedicated desks covering every kilometer of modern running culture.",
+      "articlesCount": "{{count}} demo stories",
+      "explore": "Explore Desk",
+      "descriptions": {
+        "news": "Global championships, road race coverage, records, and athlete portraits.",
+        "marathons": "Major city courses, pacing guides, qualifying standards, and race reports.",
+        "gear": "Super-shoes, daily trainers, GPS watches, and apparel tests.",
+        "training": "Periodization, lactate threshold work, biomechanics, and recovery science.",
+        "trail": "Alpine ultras, vertical kilometers, mountain safety, and endurance culture.",
+        "nutrition": "Carb-loading protocols, race-day fueling, hydration, and micronutrient strategy.",
+        "technology": "Dual-band GNSS watches, HRV recovery metrics, wearables, and sports data."
+      }
+    },
+    "manifesto": {
+      "eyebrow": "OUR STANDARD",
+      "quote": "Every stride tells a story. From dawn tempo runs in the city to high-altitude ridge crossings, we cover the sport with clarity, craft, and respect for the miles.",
+      "note": "Independent digital running magazine prototype — Phase 02."
+    }
+  },
+  "article": {
+    "by": "By",
+    "readMore": "Read Story",
+    "save": "Save story",
+    "saved": "Saved",
+    "demoLabel": "Demo",
+    "demoNotice": "Demonstration article for Phase 03. Names, dates, and analyses are illustrative placeholder content.",
+    "importedNotice": "Imported RSS summary — Short excerpt only. Full rights and original reporting belong to {{source}}.",
+    "sourceLabel": "Source",
+    "readOriginal": "Read Original Article",
+    "originalLanguage": "Original: {{lang}}",
+    "status": {
+      "demo": "Demo",
+      "imported": "Imported RSS",
+      "pending_review": "Pending Review",
+      "verified": "Verified",
+      "rejected": "Rejected"
+    },
+    "close": "Close",
+    "readingTime": "{{count}} min read",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "copied": "Copied",
+    "related": "Related Stories",
+    "previous": "Previous Story",
+    "next": "Next Story",
+    "readingProgress": "Reading progress",
+    "notFoundTitle": "Story not found",
+    "notFoundText": "This article URL does not match any demo story in the archive."
+  },
+  "newsPage": {
+    "eyebrow": "NEWS ARCHIVE",
+    "title": "Running News & Features",
+    "subtitle": "Browse every demo dispatch across road racing, trail, gear, training, nutrition, and sports technology.",
+    "featuredLabel": "Featured Story",
+    "popularTitle": "Most Read (Demo)",
+    "sortLabel": "Sort by",
+    "sortLatest": "Latest",
+    "sortPopular": "Popular",
+    "searchPlaceholder": "Filter archive by keyword...",
+    "loadMore": "Load More Stories",
+    "showingCount": "Showing {{shown}} of {{total}} stories",
+    "filterStatus": "Status",
+    "filterSource": "Source",
+    "allStatuses": "All Statuses",
+    "allSources": "All Sources",
+    "loadingFeed": "Checking for newly verified articles...",
+    "feedError": "Published news feed is temporarily unavailable. Showing available editorial demo content."
+  },
+  "categoryPage": {
+    "featuredLabel": "Desk Highlight",
+    "collectionTitle": "Stories in this Desk",
+    "emptyState": "No demo stories are currently filed under this category.",
+    "allCategories": "All Desks",
+    "notFoundTitle": "Category not found",
+    "notFoundText": "This editorial desk does not exist."
+  },
+  "eventsPage": {
+    "eyebrow": "INTERNATIONAL CALENDAR",
+    "title": "Marathons & Trail Events",
+    "subtitle": "Illustrative sample calendar for road marathons, half-marathons, 10Ks, and alpine ultras. Dates and statuses are demo data only.",
+    "searchPlaceholder": "Search event, city, or country...",
+    "filterDistance": "Distance",
+    "filterDiscipline": "Discipline",
+    "filterCountry": "Country",
+    "filterMonth": "Month",
+    "allOption": "All",
+    "disciplines": {
+      "all": "All Disciplines",
+      "road": "Road",
+      "trail": "Trail",
+      "ultra": "Ultra-Trail"
+    },
+    "distances": {
+      "all": "All Distances",
+      "10k": "10K",
+      "half": "Half-Marathon",
+      "marathon": "Marathon",
+      "ultra": "Ultra-Trail"
+    },
+    "saveEvent": "Save Event",
+    "savedEvent": "Event Saved",
+    "officialWebsite": "Official Website",
+    "registerLink": "Registration",
+    "resetFilters": "Reset Filters",
+    "resultsCount_one": "{{count}} demo event",
+    "resultsCount_other": "{{count}} demo events",
+    "emptyState": "No demo events match your current filters.",
+    "raceType": "Race Type",
+    "officialNoteTitle": "Official Links Notice",
+    "backToEvents": "Back to Calendar",
+    "notFoundTitle": "Event not found",
+    "notFoundText": "This event sheet is not available in the demo calendar."
+  },
+  "gearPage": {
+    "eyebrow": "EQUIPMENT CATALOG",
+    "title": "Running Gear & Tech",
+    "subtitle": "Explore concept shoes, GPS watches, apparel, headphones, trail packs, and fueling products. Clearly marked as demo entries.",
+    "allCategories": "All Gear",
+    "searchPlaceholder": "Search gear, brand, or category...",
+    "filterBrand": "Brand",
+    "allBrands": "All Brands",
+    "filterPrice": "Price",
+    "priceBands": {
+      "all": "All Prices",
+      "under100": "Under €100",
+      "100to200": "€100 – €200",
+      "over200": "Over €200"
+    },
+    "resetFilters": "Reset Filters",
+    "emptyState": "No gear matches your current filters.",
+    "compare": {
+      "add": "Compare",
+      "selected": "Selected",
+      "title": "Product Comparison",
+      "subtitle": "Select up to 3 items to compare specifications side by side.",
+      "clear": "Clear Selection",
+      "specLabel": "Specification",
+      "brandLabel": "Brand",
+      "categoryLabel": "Category",
+      "priceLabel": "Price",
+      "maxReached": "Up to 3 products can be compared at once."
+    },
+    "prosTitle": "Pros",
+    "consTitle": "Cons",
+    "manufacturerLink": "Manufacturer Page",
+    "categories": {
+      "shoes": "Running Shoes",
+      "trail_shoes": "Trail Shoes",
+      "watches": "GPS Watches",
+      "apparel": "Apparel",
+      "headphones": "Headphones",
+      "accessories": "Accessories",
+      "recovery": "Recovery",
+      "nutrition": "Nutrition Products"
+    },
+    "releaseLabel": "Release",
+    "specsTitle": "Specifications (Demo)",
+    "saveProduct": "Save Gear",
+    "savedProduct": "Saved",
+    "viewProduct": "View Details",
+    "backToGear": "Back to Gear",
+    "demoBadge": "DEMO CONCEPT",
+    "resultsCount_one": "{{count}} demo item",
+    "resultsCount_other": "{{count}} demo items",
+    "notFoundTitle": "Product not found",
+    "notFoundText": "This product entry does not exist in the demo catalog."
+  },
+  "search": {
+    "title": "Search PACE MAGAZINE",
+    "eyebrow": "UNIFIED SEARCH",
+    "subtitle": "Search across demo articles, race calendar events, and running gear.",
+    "placeholder": "Try marathon, carbon, trail, Garmin, nutrition...",
+    "resultsCount": "{{count}} demo results",
+    "noResults": "No stories, events, or products found for \"{{query}}\".",
+    "suggestions": "Suggested: marathon, carbon, trail, Garmin, fueling",
+    "articlesGroup": "Stories",
+    "eventsGroup": "Events",
+    "productsGroup": "Gear & Products",
+    "openFullSearch": "Open Full Search Page"
+  },
+  "bookmarks": {
+    "eyebrow": "PERSONAL ARCHIVE",
+    "title": "Saved Reading List & Gear",
+    "subtitle": "Stored locally in your browser using LocalStorage.",
+    "articlesTab": "Saved Stories ({{count}})",
+    "productsTab": "Saved Gear ({{count}})",
+    "eventsTab": "Saved Events ({{count}})",
+    "emptyArticles": "You have not saved any demo stories yet. Bookmark any article to keep it here.",
+    "emptyProducts": "You have not saved any demo gear yet. Bookmark any product to compare later.",
+    "emptyEvents": "You have not saved any events yet. Bookmark any race from the calendar to track it here.",
+    "clearArticles": "Clear Stories",
+    "clearProducts": "Clear Gear",
+    "clearEvents": "Clear Events",
+    "clearAll": "Clear All",
+    "remove": "Remove"
+  },
+  "notFound": {
+    "code": "404",
+    "eyebrow": "OFF COURSE",
+    "title": "This page isn't on the route.",
+    "subtitle": "The link you followed may be outdated or outside our Phase 02 demo routes.",
+    "homeCta": "Return Home",
+    "newsCta": "Browse News"
+  },
+  "newsletter": {
+    "eyebrow": "WEEKLY BRIEFING",
+    "title": "The Sunday Long Read.",
+    "subtitle": "A preview newsletter signup (frontend demo only — no email is sent or stored remotely).",
+    "placeholder": "runner@example.com",
+    "button": "Subscribe",
+    "success": "Demo confirmed: {{email}} added locally for this preview.",
+    "invalid": "Please enter a valid email address."
+  },
+  "footer": {
+    "tagline": "Independent international running journalism covering road, trail, technology, training, and culture.",
+    "sectionsTitle": "Sections",
+    "magazineTitle": "Explore",
+    "legalTitle": "Editorial & Legal",
+    "links": {
+      "about": "About Us",
+      "contact": "Contact",
+      "editorialPolicy": "Editorial Policy",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "copyright": "Copyright & Attribution",
+      "corrections": "Corrections Policy",
+      "affiliate": "Affiliate Disclosure"
+    },
+    "privacy": "Demo Content Notice",
+    "demoDisclaimer": "PACE MAGAZINE Phase 02 displays clearly labeled demonstration content. No external RSS feeds, databases, or live race APIs are connected.",
+    "copyright": "© {{year}} PACE MAGAZINE. All rights reserved.",
+    "phase": "Phase 02 · Multi-page Editorial"
+  }
+}
