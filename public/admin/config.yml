@@ -1,0 +1,127 @@
+backend:
+  name: github
+  repo: ayariayariamir21-bot/pace-magazine-
+  branch: main
+
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+locale: fr
+
+collections:
+  - name: editorial
+    label: Éditorial Pace Magazine
+    files:
+      - name: published_articles
+        label: Articles publiés (verified)
+        file: src/data/publishedArticles.json
+        fields:
+          - name: generatedAt
+            label: Dernière mise à jour
+            widget: string
+            required: false
+          - name: articles
+            label: Articles publiés
+            widget: list
+            summary: "{{fields.title.en}} — {{fields.sourceName}} ({{fields.status}})"
+            fields:
+              - { name: id, label: ID unique, widget: string }
+              - { name: slug, label: Slug URL, widget: string }
+              - name: status
+                label: Statut
+                widget: select
+                options: [verified, pending_review, rejected, demo]
+                default: verified
+              - name: category
+                label: Catégorie
+                widget: select
+                options: [news, marathons, gear, training, trail, nutrition, technology]
+                default: news
+              - name: originalLanguage
+                label: Langue originale
+                widget: select
+                options: [en, fr]
+                default: en
+              - { name: author, label: Auteur, widget: string }
+              - { name: sourceName, label: Source, widget: string, default: PACE MAGAZINE }
+              - { name: sourceId, label: ID Source, widget: string, default: pace-editorial }
+              - { name: originalUrl, label: URL originale (si RSS), widget: string, required: false }
+              - { name: publishedAt, label: Date (YYYY-MM-DD), widget: string }
+              - { name: readingTimeMinutes, label: Temps de lecture (min), widget: number, default: 3 }
+              - { name: imageUrl, label: Image URL (droits vérifiés uniquement), widget: string, required: false }
+              - { name: isDemo, label: "Contenu démo ?", widget: boolean, default: false }
+              - name: title
+                label: Titre
+                widget: object
+                fields:
+                  - { name: en, label: Anglais (EN), widget: string, required: false }
+                  - { name: fr, label: Français (FR), widget: string, required: false }
+              - name: excerpt
+                label: Résumé court
+                widget: object
+                fields:
+                  - { name: en, label: Anglais (EN), widget: text, required: false }
+                  - { name: fr, label: Français (FR), widget: text, required: false }
+              - name: imageAlt
+                label: Texte alternatif image
+                widget: object
+                fields:
+                  - { name: en, label: Anglais (EN), widget: string, required: false }
+                  - { name: fr, label: Français (FR), widget: string, required: false }
+              - name: sections
+                label: Sections du corps d'article
+                widget: list
+                required: false
+                fields:
+                  - name: heading
+                    label: Sous-titre
+                    widget: object
+                    fields:
+                      - { name: en, label: EN, widget: string, required: false }
+                      - { name: fr, label: FR, widget: string, required: false }
+                  - name: paragraphs
+                    label: Paragraphes
+                    widget: list
+                    fields:
+                      - { name: en, label: EN, widget: text, required: false }
+                      - { name: fr, label: FR, widget: text, required: false }
+
+      - name: pending_articles
+        label: File d'attente RSS (pending_review)
+        file: src/data/pendingArticles.json
+        fields:
+          - name: generatedAt
+            label: Dernière collecte
+            widget: string
+            required: false
+          - name: articles
+            label: Articles en attente
+            widget: list
+            summary: "{{fields.title.en}} — {{fields.sourceName}} ({{fields.status}})"
+            fields:
+              - { name: id, label: ID unique, widget: string }
+              - { name: slug, label: Slug URL, widget: string }
+              - name: status
+                label: Statut
+                widget: select
+                options: [pending_review, rejected, verified]
+                default: pending_review
+              - name: category
+                label: Catégorie
+                widget: select
+                options: [news, marathons, gear, training, trail, nutrition, technology]
+              - { name: sourceName, label: Source, widget: string }
+              - { name: originalUrl, label: URL originale, widget: string }
+              - { name: publishedAt, label: Date, widget: string }
+              - name: title
+                label: Titre
+                widget: object
+                fields:
+                  - { name: en, label: EN, widget: string, required: false }
+                  - { name: fr, label: FR, widget: string, required: false }
+              - name: excerpt
+                label: Résumé
+                widget: object
+                fields:
+                  - { name: en, label: EN, widget: text, required: false }
+                  - { name: fr, label: FR, widget: text, required: false }

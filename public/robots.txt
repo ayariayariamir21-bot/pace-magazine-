@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /search
 Disallow: /bookmarks
+Disallow: /admin
 
 # Set the SITE_URL environment variable at build time to emit the production Sitemap URL.

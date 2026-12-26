@@ -54,6 +54,7 @@ async function run() {
     'Allow: /',
     'Disallow: /search',
     'Disallow: /bookmarks',
+    'Disallow: /admin',
   ];
   if (hasExplicitSiteUrl) {
     robotsLines.push('', `Sitemap: ${rawSiteUrl}/sitemap.xml`);

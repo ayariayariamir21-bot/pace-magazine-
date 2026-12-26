@@ -4,7 +4,7 @@
  * - Stale-while-revalidate for same-origin static assets.
  * - SPA navigation fallback to `/index.html` when offline.
  */
-const CACHE_NAME = 'pace-magazine-20261226103343';
+const CACHE_NAME = 'pace-magazine-20261226112838';
 const CORE_ASSETS = ['/', '/index.html', '/manifest.webmanifest', '/icons/pace-icon.svg'];
 
 self.addEventListener('install', (event) => {

@@ -11,7 +11,7 @@
     "verify:dist": "node scripts/verify-dist.mjs",
     "readiness:check": "node scripts/check-production-readiness.mjs",
     "readiness:production": "node scripts/check-production-readiness.mjs --strict",
-    "build": "npm run seo:sitemap && npm run pwa:version && tsc -b && vite build && npm run ssg:build && npm run verify:dist",
+    "build": "npm run editorial:sync && npm run seo:sitemap && npm run pwa:version && tsc -b && vite build && npm run ssg:build && npm run verify:dist",
     "typecheck": "tsc -b --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
