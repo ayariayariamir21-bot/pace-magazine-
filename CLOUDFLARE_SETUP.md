@@ -4,7 +4,7 @@
 
 ## 1. Prerequisites
 - A verified Cloudflare account (free tier supports static sites and Pages).
-- A GitHub repository containing `E:\pace-magazine` (note: local `.git` is not initialized yet).
+- A GitHub repository containing `E:\pace-magazine` (`https://github.com/ayariayariamir21-bot/pace-magazine-.git`, branch `main`).
 - Explicit approval to connect GitHub to Cloudflare.
 
 ## 2. Project Configuration on Cloudflare Pages

@@ -3,7 +3,7 @@
 ## Target Architecture
 `GitHub → GitHub Actions (CI) → Vite + SSG Build → Cloudflare Pages → Custom .com Domain`
 
-> **Status:** Local CI/CD and Cloudflare Pages configuration files are prepared. No Git repository, remote GitHub repo, Cloudflare account, or public deployment is currently connected.
+> **Status:** Local Git repository pushed to GitHub (`main`). CI/CD and Cloudflare Pages configuration files are prepared. No Cloudflare account or public deployment is currently connected.
 
 ---
 
@@ -21,7 +21,7 @@
 4. `npm run typecheck` (TypeScript strict mode)
 5. `npm run lint` (ESLint)
 6. `npm test` (Vitest + React Testing Library)
-7. `npm run build` (SEO sitemap & robots generation, Service Worker versioning, Vite client build, SSG prerendering of 24+ HTML files including `404.html`, and `scripts/verify-dist.mjs`)
+7. `npm run build` (SEO sitemap & robots generation, Service Worker versioning, Vite client build, SSG prerendering of 32 HTML files including `404.html`, and `scripts/verify-dist.mjs`)
 
 ### Troubleshooting Failing CI
 - **`npm ci` fails:** Run `npm install` locally and commit the updated `package-lock.json`.

@@ -6,5 +6,10 @@
 /bookmarks /index.html 200
 /bookmarks/ /index.html 200
 
-# Canonical category alias redirect
+# Canonical category alias redirects
 /category/marathon /category/marathons 301
+/category/news /news 301
+/category/gear /gear 301
+/category/training /training 301
+/category/trail /trail 301
+/category/nutrition /nutrition 301
