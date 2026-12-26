@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:54:07.613Z",
+  "generatedAt": "2026-12-26T17:35:23.409Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -47,10 +47,52 @@
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
       "rawCount": 9,
-      "addedToQueue": 1
+      "addedToQueue": 0
     }
   ],
   "articles": [
+    {
+      "id": "rss-athletics-weekly-h9i3a1",
+      "slug": "athletics-weekly-cross-country-s-fixture-shuffle-leaves-athletes-out-in-the-cold-h9i3",
+      "category": "news",
+      "title": {
+        "en": "Cross-country’s fixture shuffle leaves athletes out in the cold",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "County championships are now split either side of Christmas after another rethink of the calendar. But has anyone asked the",
+        "fr": ""
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-26",
+      "fetchedAt": "2026-12-26T17:35:23.409Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Cross-country’s fixture shuffle leaves athletes out in the cold",
+        "fr": "Cross-country’s fixture shuffle leaves athletes out in the cold"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/opinion/cross-countrys-fixture-shuffle-leaves-athletes-out-in-the-cold-1040014605/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "County championships are now split either side of Christmas after another rethink of the calendar. But has anyone asked the",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-athletics-weekly-h9i2ni",
       "slug": "athletics-weekly-2026-review-the-best-of-the-throws-h9i2",
