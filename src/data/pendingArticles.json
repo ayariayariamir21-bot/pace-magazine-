@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:26:33.971Z",
+  "generatedAt": "2026-12-26T12:54:07.613Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 5
+      "addedToQueue": 0
     },
     {
       "sourceId": "dcrainmaker",
@@ -15,7 +15,7 @@
       "rssUrl": "https://www.dcrainmaker.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 5
+      "addedToQueue": 0
     },
     {
       "sourceId": "athletics-weekly",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 5
+      "addedToQueue": 1
     },
     {
       "sourceId": "distances-plus",
@@ -31,7 +31,7 @@
       "rssUrl": "https://distances.plus/feed/",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 5
+      "addedToQueue": 0
     },
     {
       "sourceId": "believe-in-the-run",
@@ -39,7 +39,7 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 5
+      "addedToQueue": 0
     },
     {
       "sourceId": "canadian-running",
@@ -47,10 +47,94 @@
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
       "rawCount": 9,
-      "addedToQueue": 5
+      "addedToQueue": 1
     }
   ],
   "articles": [
+    {
+      "id": "rss-athletics-weekly-h9i2ni",
+      "slug": "athletics-weekly-2026-review-the-best-of-the-throws-h9i2",
+      "category": "gear",
+      "title": {
+        "en": "2026 review: the best of the throws",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "A four-metre discus PB in London, a 90-metre championship javelin record in Birmingham and a British discus record in Oklahoma",
+        "fr": ""
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-26",
+      "fetchedAt": "2026-12-26T12:54:07.613Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2026 review: the best of the throws",
+        "fr": "2026 review: the best of the throws"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/2026-review-the-best-of-the-throws-1040014550/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "A four-metre discus PB in London, a 90-metre championship javelin record in Birmingham and a British discus record in Oklahoma",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy8hjk",
+      "slug": "canadian-running-how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyro-1yy8",
+      "category": "news",
+      "title": {
+        "en": "How one runner uses the treadmill to train for marathons, ultras and Hyrox",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Rina Atienza used to avoid treadmills—now she uses one to train for everything",
+        "fr": ""
+      },
+      "author": "Canadian Running in partnership with Peloton",
+      "publishedAt": "2026-12-26",
+      "fetchedAt": "2026-12-26T12:54:07.613Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "How one runner uses the treadmill to train for marathons, ultras and Hyrox",
+        "fr": "How one runner uses the treadmill to train for marathons, ultras and Hyrox"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyrox/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Rina Atienza used to avoid treadmills—now she uses one to train for everything",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-irunfar-dyo1ax",
       "slug": "irunfar-pleasurable-void-a-film-about-presence-and-calm-dyo1",
