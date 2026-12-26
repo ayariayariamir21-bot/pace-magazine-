@@ -3,5 +3,6 @@ Allow: /
 Disallow: /search
 Disallow: /bookmarks
 Disallow: /admin
+Disallow: /studio
 
 # Set the SITE_URL environment variable at build time to emit the production Sitemap URL.

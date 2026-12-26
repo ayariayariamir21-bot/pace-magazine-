@@ -24,3 +24,17 @@
   Cache-Control: no-cache, no-store, must-revalidate
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'self' https://unpkg.com https://api.github.com https://github.com https://raw.githubusercontent.com; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com https://github.com https://raw.githubusercontent.com https://unpkg.com; frame-ancestors 'none'
+
+/studio
+  X-Robots-Tag: noindex, nofollow
+  ! Cache-Control
+  Cache-Control: no-cache, no-store, must-revalidate
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://avatars.githubusercontent.com https://images.unsplash.com data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+
+/studio/*
+  X-Robots-Tag: noindex, nofollow
+  ! Cache-Control
+  Cache-Control: no-cache, no-store, must-revalidate
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://avatars.githubusercontent.com https://images.unsplash.com data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'

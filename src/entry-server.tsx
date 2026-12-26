@@ -16,6 +16,7 @@ import { NewsPage } from '@/pages/NewsPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { ProductDetailPage } from '@/pages/ProductDetailPage';
 import { SearchPage } from '@/pages/SearchPage';
+import { StudioPage } from '@/pages/StudioPage';
 import type { Article } from '@/types';
 
 const noop = () => {};
@@ -188,6 +189,7 @@ export function renderRoute({ url, publishedArticles }: RenderOptions): string {
             path="/affiliate-disclosure"
             element={<InstitutionalPage slug="affiliate-disclosure" />}
           />
+          <Route path="/studio" element={<StudioPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </EditorialLayout>

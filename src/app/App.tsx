@@ -14,6 +14,7 @@ const ProductDetailPage = lazy(() => import('@/pages/ProductDetailPage'));
 const BookmarksPage = lazy(() => import('@/pages/BookmarksPage'));
 const SearchPage = lazy(() => import('@/pages/SearchPage'));
 const InstitutionalPage = lazy(() => import('@/pages/InstitutionalPage'));
+const StudioPage = lazy(() => import('@/pages/StudioPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
 
 function RouteLoader() {
@@ -204,6 +205,7 @@ export function App() {
               path="/affiliate-disclosure"
               element={<InstitutionalPage slug="affiliate-disclosure" />}
             />
+            <Route path="/studio" element={<StudioPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Suspense>

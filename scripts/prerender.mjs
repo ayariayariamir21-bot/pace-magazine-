@@ -224,6 +224,12 @@ async function run() {
       description:
         'Disclosure confirming the current status of affiliate partnerships on Pace Magazine.',
     },
+    {
+      path: '/studio',
+      title: 'PACE Studio — Admin',
+      description: 'Private editorial dashboard for PACE MAGAZINE.',
+      noIndex: true,
+    },
   ];
 
   // Add ONLY verified articles from publishedArticles.json
