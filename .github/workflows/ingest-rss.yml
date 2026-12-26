@@ -23,6 +23,11 @@ jobs:
       - name: Run RSS collection into pending queue
         run: npm run ingest:rss
 
+      - name: Enrich pending RSS items with AI summaries (EN/FR)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run ai:summarize
+
       - name: Validate pendingArticles.json syntax
         run: node -e "const fs = require('fs'); const data = JSON.parse(fs.readFileSync('src/data/pendingArticles.json', 'utf8')); if (!Array.isArray(data.articles)) throw new Error('Invalid pendingArticles.json structure');"
 

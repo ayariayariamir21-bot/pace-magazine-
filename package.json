@@ -16,6 +16,7 @@
     "lint": "eslint .",
     "test": "vitest run",
     "ingest:rss": "node scripts/ingest-rss.mjs",
+    "ai:summarize": "node scripts/ai-summarize.mjs",
     "editorial:approve": "node scripts/publish-article.mjs approve",
     "editorial:reject": "node scripts/publish-article.mjs reject",
     "editorial:sync": "node scripts/publish-article.mjs sync",
