@@ -1,0 +1,255 @@
+{
+  "generatedAt": "2026-12-26T12:24:49.776Z",
+  "events": [
+    {
+      "id": "evt-01",
+      "slug": "paris-spring-marathon-demo",
+      "name": "Paris Spring Marathon (Demo)",
+      "city": {
+        "en": "Paris",
+        "fr": "Paris"
+      },
+      "country": {
+        "en": "France",
+        "fr": "France"
+      },
+      "countryCode": "FR",
+      "date": "2027-04-11",
+      "monthKey": "2027-04",
+      "monthLabel": {
+        "en": "APR 2027",
+        "fr": "AVR 2027"
+      },
+      "distance": {
+        "en": "42.195 km",
+        "fr": "42,195 km"
+      },
+      "distanceCategory": "marathon",
+      "discipline": "road",
+      "raceType": {
+        "en": "Road Marathon",
+        "fr": "Marathon sur route"
+      },
+      "elevation": "+160 m",
+      "series": {
+        "en": "Road Major · Demo",
+        "fr": "Majeur Route · Démo"
+      },
+      "status": "open",
+      "description": {
+        "en": "Illustrative city-center marathon looping past grand boulevards, riverbanks, and forested park stretches. All dates and entry statuses are sample demo data.",
+        "fr": "Marathon urbain illustratif reliant grands boulevards, quais et allées boisées. Toutes les dates et statuts sont des données de démonstration."
+      },
+      "officialWebsiteNote": {
+        "en": "Official website & registration links are intentionally omitted for demo entries.",
+        "fr": "Les liens officiels et d’inscription sont volontairement omis pour cette fiche de démonstration."
+      },
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": {
+        "en": "Parisian boulevard at dawn along a marathon route",
+        "fr": "Boulevard parisien à l’aube sur un parcours de marathon"
+      },
+      "isDemo": true
+    },
+    {
+      "id": "evt-02",
+      "slug": "mont-blanc-alpine-100k-demo",
+      "name": "Mont-Blanc Alpine 100K (Demo)",
+      "city": {
+        "en": "Chamonix",
+        "fr": "Chamonix"
+      },
+      "country": {
+        "en": "France",
+        "fr": "France"
+      },
+      "countryCode": "FR",
+      "date": "2027-08-27",
+      "monthKey": "2027-08",
+      "monthLabel": {
+        "en": "AUG 2027",
+        "fr": "AOÛ 2027"
+      },
+      "distance": {
+        "en": "101 km",
+        "fr": "101 km"
+      },
+      "distanceCategory": "ultra",
+      "discipline": "ultra",
+      "raceType": {
+        "en": "Alpine Ultra-Trail",
+        "fr": "Ultra-Trail Alpin"
+      },
+      "elevation": "+6,100 m",
+      "series": {
+        "en": "Ultra-Trail · Demo",
+        "fr": "Ultra-Trail · Démo"
+      },
+      "status": "lottery",
+      "description": {
+        "en": "Sample high-mountain loop featuring exposed ridges, steep technical descents, and overnight valley aid stations.",
+        "fr": "Boucle de démonstration en haute montagne mêlant crêtes exposées, descentes techniques et ravitaillements nocturnes."
+      },
+      "officialWebsiteNote": {
+        "en": "Demo entry only — no verified registration link connected.",
+        "fr": "Fiche de démonstration uniquement — aucun lien d’inscription vérifié connecté."
+      },
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": {
+        "en": "Dramatic alpine mountain peaks under morning light",
+        "fr": "Sommets alpins sous la lumière matinale"
+      },
+      "isDemo": true
+    },
+    {
+      "id": "evt-03",
+      "slug": "berlin-fast-course-42k-demo",
+      "name": "Berlin Fast Course 42K (Demo)",
+      "city": {
+        "en": "Berlin",
+        "fr": "Berlin"
+      },
+      "country": {
+        "en": "Germany",
+        "fr": "Allemagne"
+      },
+      "countryCode": "DE",
+      "date": "2027-09-26",
+      "monthKey": "2027-09",
+      "monthLabel": {
+        "en": "SEP 2027",
+        "fr": "SEP 2027"
+      },
+      "distance": {
+        "en": "42.195 km",
+        "fr": "42,195 km"
+      },
+      "distanceCategory": "marathon",
+      "discipline": "road",
+      "raceType": {
+        "en": "Flat Road Marathon",
+        "fr": "Marathon rapide plat"
+      },
+      "elevation": "+45 m",
+      "series": {
+        "en": "Flat Road · Demo",
+        "fr": "Route Rapide · Démo"
+      },
+      "status": "upcoming",
+      "description": {
+        "en": "Wide avenues, gentle turns, and predictable autumn temperatures make this illustrative demo event ideal for pacing analyses.",
+        "fr": "De larges avenues et un profil très plat font de cet événement de démonstration un terrain idéal pour l’analyse d’allure."
+      },
+      "officialWebsiteNote": {
+        "en": "Demo entry only — dates and availability are illustrative.",
+        "fr": "Fiche de démonstration — les dates et disponibilités sont illustratives."
+      },
+      "imageUrl": "https://images.unsplash.com/photo-1528642474498-1af0c17fd8c3?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": {
+        "en": "Pack of runners speeding down a wide city avenue",
+        "fr": "Peloton de coureurs lancé sur une large avenue urbaine"
+      },
+      "isDemo": true
+    },
+    {
+      "id": "evt-04",
+      "slug": "kyoto-autumn-half-demo",
+      "name": "Kyoto Autumn Half (Demo)",
+      "city": {
+        "en": "Kyoto",
+        "fr": "Kyoto"
+      },
+      "country": {
+        "en": "Japan",
+        "fr": "Japon"
+      },
+      "countryCode": "JP",
+      "date": "2027-11-14",
+      "monthKey": "2027-11",
+      "monthLabel": {
+        "en": "NOV 2027",
+        "fr": "NOV 2027"
+      },
+      "distance": {
+        "en": "21.1 km",
+        "fr": "21,1 km"
+      },
+      "distanceCategory": "half",
+      "discipline": "road",
+      "raceType": {
+        "en": "Half-Marathon",
+        "fr": "Semi-Marathon"
+      },
+      "elevation": "+110 m",
+      "series": {
+        "en": "Half-Marathon · Demo",
+        "fr": "Semi-Marathon · Démo"
+      },
+      "status": "open",
+      "description": {
+        "en": "A scenic demonstration half-marathon running alongside calm rivers and autumn foliage.",
+        "fr": "Un semi-marathon de démonstration longeant les rivières et les érables d’automne."
+      },
+      "officialWebsiteNote": {
+        "en": "Demo entry only — no live registration URL is attached.",
+        "fr": "Fiche de démonstration — aucun lien d’inscription réel attaché."
+      },
+      "imageUrl": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": {
+        "en": "Solitary runner training on a scenic tree-lined road",
+        "fr": "Coureur solitaire s’entraînant sur une route bordée d’arbres"
+      },
+      "isDemo": true
+    },
+    {
+      "id": "evt-05",
+      "slug": "barcelona-harbor-10k-demo",
+      "name": "Barcelona Harbor 10K (Demo)",
+      "city": {
+        "en": "Barcelona",
+        "fr": "Barcelone"
+      },
+      "country": {
+        "en": "Spain",
+        "fr": "Espagne"
+      },
+      "countryCode": "ES",
+      "date": "2027-02-21",
+      "monthKey": "2027-02",
+      "monthLabel": {
+        "en": "FEB 2027",
+        "fr": "FÉV 2027"
+      },
+      "distance": {
+        "en": "10 km",
+        "fr": "10 km"
+      },
+      "distanceCategory": "10k",
+      "discipline": "road",
+      "raceType": {
+        "en": "Road 10K",
+        "fr": "10 km sur route"
+      },
+      "elevation": "+20 m",
+      "series": {
+        "en": "Winter Speed · Demo",
+        "fr": "Vitesse Hiver · Démo"
+      },
+      "status": "open",
+      "description": {
+        "en": "Fast waterfront 10K sample course designed for early-season speed checks.",
+        "fr": "Parcours de démonstration rapide en bord de mer idéal pour un test de début de saison."
+      },
+      "officialWebsiteNote": {
+        "en": "Demo entry only — not connected to any official race platform.",
+        "fr": "Fiche de démonstration — non reliée à une plateforme officielle."
+      },
+      "imageUrl": "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": {
+        "en": "Competitive runners racing a fast coastal road course",
+        "fr": "Coureurs lancés sur un parcours côtier rapide"
+      },
+      "isDemo": true
+    }
+  ]
+}

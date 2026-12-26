@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, type FormEvent } from 'react';
 import {
+  Calendar,
   CheckCircle2,
   ExternalLink,
   FilePlus2,
@@ -8,6 +9,7 @@ import {
   Lock,
   LogOut,
   Newspaper,
+  Package,
   Pencil,
   RefreshCw,
   Search,
@@ -15,6 +17,8 @@ import {
   XCircle,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { EventsManager } from '@/components/studio/EventsManager';
+import { GearManager } from '@/components/studio/GearManager';
 import { Button } from '@/components/ui/Button';
 import { CategoryBadge } from '@/components/ui/CategoryBadge';
 import {
@@ -23,7 +27,7 @@ import {
   verifyGithubToken,
   type GithubUserInfo,
 } from '@/services/admin/githubApi';
-import type { Article, CategorySlug } from '@/types';
+import type { Article, CategorySlug, GearProduct, MarathonEvent } from '@/types';
 import { usePageSeo } from '@/utils/seo';
 
 interface JsonPayload {
@@ -32,7 +36,17 @@ interface JsonPayload {
   articles: Article[];
 }
 
-type StudioTab = 'overview' | 'pending' | 'published' | 'editor';
+interface EventsPayload {
+  generatedAt?: string;
+  events: MarathonEvent[];
+}
+
+interface ProductsPayload {
+  generatedAt?: string;
+  products: GearProduct[];
+}
+
+type StudioTab = 'overview' | 'pending' | 'published' | 'events' | 'gear' | 'editor';
 
 const TOKEN_STORAGE_KEY = 'pace_studio_token';
 const CATEGORIES: CategorySlug[] = [
@@ -115,6 +129,10 @@ export function StudioPage() {
   const [publishedPayload, setPublishedPayload] = useState<JsonPayload>({ articles: [] });
   const [publishedSha, setPublishedSha] = useState('');
   const [publicPublishedSha, setPublicPublishedSha] = useState('');
+  const [eventsPayload, setEventsPayload] = useState<EventsPayload>({ events: [] });
+  const [eventsSha, setEventsSha] = useState('');
+  const [productsPayload, setProductsPayload] = useState<ProductsPayload>({ products: [] });
+  const [productsSha, setProductsSha] = useState('');
 
   const [searchQuery, setSearchQuery] = useState('');
   const [draft, setDraft] = useState<Article>(() => emptyArticle());
@@ -124,16 +142,22 @@ export function StudioPage() {
     setIsLoadingData(true);
     setBanner(null);
     try {
-      const [pend, pub, pubPublic] = await Promise.all([
+      const [pend, pub, pubPublic, evts, prods] = await Promise.all([
         getRepoJson<JsonPayload>('src/data/pendingArticles.json', activeToken),
         getRepoJson<JsonPayload>('src/data/publishedArticles.json', activeToken),
         getRepoJson<JsonPayload>('public/data/publishedArticles.json', activeToken),
+        getRepoJson<EventsPayload>('src/data/events.json', activeToken),
+        getRepoJson<ProductsPayload>('src/data/products.json', activeToken),
       ]);
       setPendingPayload(pend.data);
       setPendingSha(pend.sha);
       setPublishedPayload(pub.data);
       setPublishedSha(pub.sha);
       setPublicPublishedSha(pubPublic.sha);
+      setEventsPayload(evts.data);
+      setEventsSha(evts.sha);
+      setProductsPayload(prods.data);
+      setProductsSha(prods.sha);
     } catch (error) {
       setBanner({
         type: 'error',
@@ -384,6 +408,68 @@ export function StudioPage() {
     }
   };
 
+  const handleSaveEvents = async (nextEvents: MarathonEvent[], commitMessage: string) => {
+    setIsSaving(true);
+    setBanner(null);
+    try {
+      const nextPayload: EventsPayload = {
+        generatedAt: new Date().toISOString(),
+        events: nextEvents,
+      };
+      const newSha = await putRepoJson(
+        'src/data/events.json',
+        nextPayload,
+        eventsSha,
+        commitMessage,
+        token,
+      );
+      setEventsPayload(nextPayload);
+      setEventsSha(newSha);
+      setBanner({
+        type: 'ok',
+        text: 'Événements enregistrés sur GitHub ! Cloudflare met le site à jour (~1 min).',
+      });
+    } catch (error) {
+      setBanner({
+        type: 'error',
+        text: error instanceof Error ? error.message : 'Erreur d’enregistrement.',
+      });
+    } finally {
+      setIsSaving(false);
+    }
+  };
+
+  const handleSaveProducts = async (nextProducts: GearProduct[], commitMessage: string) => {
+    setIsSaving(true);
+    setBanner(null);
+    try {
+      const nextPayload: ProductsPayload = {
+        generatedAt: new Date().toISOString(),
+        products: nextProducts,
+      };
+      const newSha = await putRepoJson(
+        'src/data/products.json',
+        nextPayload,
+        productsSha,
+        commitMessage,
+        token,
+      );
+      setProductsPayload(nextPayload);
+      setProductsSha(newSha);
+      setBanner({
+        type: 'ok',
+        text: 'Catalogue Gear enregistré sur GitHub ! Cloudflare met le site à jour (~1 min).',
+      });
+    } catch (error) {
+      setBanner({
+        type: 'error',
+        text: error instanceof Error ? error.message : 'Erreur d’enregistrement.',
+      });
+    } finally {
+      setIsSaving(false);
+    }
+  };
+
   const pendingReviewList = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return pendingPayload.articles.filter((a) => {
@@ -547,6 +633,30 @@ export function StudioPage() {
           </button>
           <button
             type="button"
+            onClick={() => setTab('events')}
+            className={`inline-flex cursor-pointer items-center gap-2 border px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] ${
+              tab === 'events'
+                ? 'border-[#111111] bg-[#111111] text-white'
+                : 'border-[#deded9] bg-white text-[#111111] hover:border-[#111111]'
+            }`}
+          >
+            <Calendar className="h-4 w-4" aria-hidden="true" />
+            Événements ({eventsPayload.events.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab('gear')}
+            className={`inline-flex cursor-pointer items-center gap-2 border px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] ${
+              tab === 'gear'
+                ? 'border-[#111111] bg-[#111111] text-white'
+                : 'border-[#deded9] bg-white text-[#111111] hover:border-[#111111]'
+            }`}
+          >
+            <Package className="h-4 w-4" aria-hidden="true" />
+            Gear ({productsPayload.products.length})
+          </button>
+          <button
+            type="button"
             onClick={() => {
               setDraft(emptyArticle());
               setEditingOrigin('new');
@@ -625,6 +735,58 @@ export function StudioPage() {
                 Voir /news <ExternalLink className="h-3 w-3" aria-hidden="true" />
               </Link>
             </div>
+            <button
+              type="button"
+              onClick={() => setTab('events')}
+              className="cursor-pointer border border-[#deded9] bg-white p-6 text-left transition-colors hover:border-[#111111]"
+            >
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#777777]">
+                Événements
+              </p>
+              <p className="mt-2 font-[var(--font-display)] text-4xl font-black text-[#111111]">
+                {eventsPayload.events.length}
+              </p>
+              <span className="mt-2 inline-block text-xs font-semibold text-[#F36B32]">
+                Gérer le calendrier →
+              </span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setTab('gear')}
+              className="cursor-pointer border border-[#deded9] bg-white p-6 text-left transition-colors hover:border-[#111111]"
+            >
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#777777]">
+                Produits Gear
+              </p>
+              <p className="mt-2 font-[var(--font-display)] text-4xl font-black text-[#111111]">
+                {productsPayload.products.length}
+              </p>
+              <span className="mt-2 inline-block text-xs font-semibold text-[#F36B32]">
+                Gérer le catalogue →
+              </span>
+            </button>
+          </div>
+        )}
+
+        {/* EVENTS TAB */}
+        {tab === 'events' && (
+          <div className="mt-8">
+            <EventsManager
+              events={eventsPayload.events}
+              isSaving={isSaving}
+              onSaveEvents={handleSaveEvents}
+            />
+          </div>
+        )}
+
+        {/* GEAR TAB */}
+        {tab === 'gear' && (
+          <div className="mt-8">
+            <GearManager
+              products={productsPayload.products}
+              isSaving={isSaving}
+              onSaveProducts={handleSaveProducts}
+            />
           </div>
         )}
 

@@ -14,7 +14,8 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const DIST_DIR = path.resolve(ROOT_DIR, 'dist');
 const SERVER_DIR = path.resolve(ROOT_DIR, 'dist-server');
 const PUBLISHED_PATH = path.resolve(ROOT_DIR, 'src/data/publishedArticles.json');
-const DEMO_CONTENT_PATH = path.resolve(ROOT_DIR, 'src/data/demoContent.ts');
+const EVENTS_PATH = path.resolve(ROOT_DIR, 'src/data/events.json');
+const PRODUCTS_PATH = path.resolve(ROOT_DIR, 'src/data/products.json');
 
 const SITE_URL = (process.env.SITE_URL || '').trim().replace(/\/+$/, '');
 
@@ -86,21 +87,6 @@ function injectIntoTemplate(template, appHtml, meta, inlinePublishedScript) {
   return html;
 }
 
-function extractSlugsFromDemo(source, arrayName) {
-  const start = source.indexOf(`export const ${arrayName}`);
-  if (start < 0) return [];
-  const nextExport = source.indexOf('export const ', start + 20);
-  const section = nextExport > 0 ? source.slice(start, nextExport) : source.slice(start);
-  const slugs = [];
-  const regex = /slug:\s*'([^']+)'/g;
-  let match = regex.exec(section);
-  while (match !== null) {
-    slugs.push(match[1]);
-    match = regex.exec(section);
-  }
-  return slugs;
-}
-
 async function run() {
   const template = await fs.readFile(path.join(DIST_DIR, 'index.html'), 'utf8');
   const publishedRaw = JSON.parse(await fs.readFile(PUBLISHED_PATH, 'utf8'));
@@ -108,9 +94,10 @@ async function run() {
     (article) => article && article.status === 'verified' && article.slug,
   );
 
-  const demoSource = await fs.readFile(DEMO_CONTENT_PATH, 'utf8');
-  const eventSlugs = extractSlugsFromDemo(demoSource, 'DEMO_EVENTS');
-  const productSlugs = extractSlugsFromDemo(demoSource, 'DEMO_PRODUCTS');
+  const eventsRaw = JSON.parse(await fs.readFile(EVENTS_PATH, 'utf8'));
+  const productsRaw = JSON.parse(await fs.readFile(PRODUCTS_PATH, 'utf8'));
+  const eventsList = Array.isArray(eventsRaw.events) ? eventsRaw.events : [];
+  const productsList = Array.isArray(productsRaw.products) ? productsRaw.products : [];
 
   const serverEntry = await import(
     pathToFileURL(path.join(SERVER_DIR, 'entry-server.js')).href
@@ -256,32 +243,46 @@ async function run() {
     });
   }
 
-  // Add demo event sheets
-  for (const slug of eventSlugs) {
-    const label = slug
-      .replace(/-demo$/i, '')
-      .split('-')
-      .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
-      .join(' ');
+  // Add event sheets from src/data/events.json
+  for (const evt of eventsList) {
+    if (!evt || !evt.slug) continue;
+    const baseName = evt.name
+      ? String(evt.name).replace(/\s*\(Demo\)$/i, '').trim()
+      : evt.slug
+          .replace(/-demo$/i, '')
+          .split('-')
+          .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
+          .join(' ');
+    const isDemo = Boolean(evt.isDemo);
     routes.push({
-      path: `/events/${slug}`,
-      title: `${label} (Demo)`,
-      description: `Illustrative demo event sheet for ${label} on PACE MAGAZINE.`,
+      path: `/events/${evt.slug}`,
+      title: isDemo ? `${baseName} (Demo)` : baseName,
+      description: isDemo
+        ? `Illustrative demo event sheet for ${baseName} on PACE MAGAZINE.`
+        : evt.description?.en || evt.description?.fr || baseName,
+      imageUrl: evt.imageUrl || undefined,
     });
   }
 
-  // Add demo product sheets
-  for (const slug of productSlugs) {
-    const label = slug
-      .replace(/-demo$/i, '')
-      .split('-')
-      .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
-      .join(' ');
+  // Add product sheets from src/data/products.json
+  for (const product of productsList) {
+    if (!product || !product.slug) continue;
+    const baseName = product.name
+      ? String(product.name).replace(/\s*\(Demo\)$/i, '').trim()
+      : product.slug
+          .replace(/-demo$/i, '')
+          .split('-')
+          .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
+          .join(' ');
+    const isDemo = Boolean(product.isDemo);
     routes.push({
-      path: `/gear/${slug}`,
-      title: `${label} (Demo)`,
-      description: `Illustrative demo running gear specification for ${label} on PACE MAGAZINE.`,
+      path: `/gear/${product.slug}`,
+      title: isDemo ? `${baseName} (Demo)` : baseName,
+      description: isDemo
+        ? `Illustrative demo running gear specification for ${baseName} on PACE MAGAZINE.`
+        : product.description?.en || product.description?.fr || baseName,
       type: 'product',
+      imageUrl: product.imageUrl || undefined,
     });
   }
 
@@ -327,7 +328,7 @@ async function run() {
   await fs.rm(SERVER_DIR, { recursive: true, force: true });
 
   console.log(
-    `[SSG] Pre-rendered ${renderedCount} HTML files (${verifiedArticles.length} verified article(s), ${eventSlugs.length} demo events, ${productSlugs.length} demo products, + 404.html).`,
+    `[SSG] Pre-rendered ${renderedCount} HTML files (${verifiedArticles.length} verified article(s), ${eventsList.length} events, ${productsList.length} products, + 404.html).`,
   );
 }
 
