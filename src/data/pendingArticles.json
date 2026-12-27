@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:35:23.409Z",
+  "generatedAt": "2026-12-27T12:17:33.004Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 1
+      "addedToQueue": 2
     },
     {
       "sourceId": "distances-plus",
@@ -51,6 +51,90 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-athletics-weekly-h9i2nj",
+      "slug": "athletics-weekly-2026-review-the-best-of-endurance-running-on-the-track-h9i2",
+      "category": "gear",
+      "title": {
+        "en": "2026 review: the best of endurance running on the track",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Josh Kerr’s mile world record, Audrey Werro’s perfect 800m season and a 17-year-old making history in Toruń – middle and",
+        "fr": ""
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-27",
+      "fetchedAt": "2026-12-27T12:17:33.004Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2026 review: the best of endurance running on the track",
+        "fr": "2026 review: the best of endurance running on the track"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/2026-review-the-best-of-endurance-running-on-the-track-1040014551/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Josh Kerr’s mile world record, Audrey Werro’s perfect 800m season and a 17-year-old making history in Toruń – middle and",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i0gg",
+      "slug": "athletics-weekly-resolutions-at-the-double-the-rich-tradition-of-new-year-footraces-h9i0",
+      "category": "news",
+      "title": {
+        "en": "Resolutions at the double: the rich tradition of new year footraces",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "A Welsh shepherd who raced the kettle, miners with synchronised watches and a Cornish tor billed as a hangover cure",
+        "fr": ""
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-27",
+      "fetchedAt": "2026-12-27T12:17:33.004Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Resolutions at the double: the rich tradition of new year footraces",
+        "fr": "Resolutions at the double: the rich tradition of new year footraces"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/meetings/resolutions-at-the-double-the-rich-tradition-of-new-year-footraces-1040014266/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "A Welsh shepherd who raced the kettle, miners with synchronised watches and a Cornish tor billed as a hangover cure",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-athletics-weekly-h9i3a1",
       "slug": "athletics-weekly-cross-country-s-fixture-shuffle-leaves-athletes-out-in-the-cold-h9i3",
