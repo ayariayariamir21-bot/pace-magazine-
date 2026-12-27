@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:17:33.004Z",
+  "generatedAt": "2026-12-27T12:21:51.004Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -141,11 +141,11 @@
       "category": "news",
       "title": {
         "en": "Cross-country’s fixture shuffle leaves athletes out in the cold",
-        "fr": ""
+        "fr": "Le chamboulement du calendrier de cross-country laisse les athlètes sur la touche"
       },
       "excerpt": {
         "en": "County championships are now split either side of Christmas after another rethink of the calendar. But has anyone asked the",
-        "fr": ""
+        "fr": "Selon Athletics Weekly, de recent changements de calendrier ont scindé les championnats départementaux de cross-country de part et d'autre de Noël, soulevant des questions sur la consultation des athlètes."
       },
       "author": "Athletics Weekly",
       "publishedAt": "2026-12-26",
@@ -171,7 +171,7 @@
           "paragraphs": [
             {
               "en": "County championships are now split either side of Christmas after another rethink of the calendar. But has anyone asked the",
-              "fr": ""
+              "fr": "Selon Athletics Weekly, de recent changements de calendrier ont scindé les championnats départementaux de cross-country de part et d'autre de Noël, soulevant des questions sur la consultation des athlètes."
             }
           ]
         }
@@ -180,14 +180,14 @@
     {
       "id": "rss-athletics-weekly-h9i2ni",
       "slug": "athletics-weekly-2026-review-the-best-of-the-throws-h9i2",
-      "category": "gear",
+      "category": "news",
       "title": {
         "en": "2026 review: the best of the throws",
-        "fr": ""
+        "fr": "Bilan 2026 : le meilleur des lancers"
       },
       "excerpt": {
         "en": "A four-metre discus PB in London, a 90-metre championship javelin record in Birmingham and a British discus record in Oklahoma",
-        "fr": ""
+        "fr": "Athletics Weekly revient sur les meilleures performances de lancers, soulignant un record personnel au disque à Londres, un record du javelot à Birmingham et un record britannique du disque en Oklahoma."
       },
       "author": "Athletics Weekly",
       "publishedAt": "2026-12-26",
@@ -213,7 +213,7 @@
           "paragraphs": [
             {
               "en": "A four-metre discus PB in London, a 90-metre championship javelin record in Birmingham and a British discus record in Oklahoma",
-              "fr": ""
+              "fr": "Athletics Weekly revient sur les meilleures performances de lancers, soulignant un record personnel au disque à Londres, un record du javelot à Birmingham et un record britannique du disque en Oklahoma."
             }
           ]
         }
@@ -222,14 +222,14 @@
     {
       "id": "rss-canadian-running-1yy8hjk",
       "slug": "canadian-running-how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyro-1yy8",
-      "category": "news",
+      "category": "training",
       "title": {
         "en": "How one runner uses the treadmill to train for marathons, ultras and Hyrox",
-        "fr": ""
+        "fr": "Comment une coureuse utilise le tapis de course pour s'entraîner aux marathons, ultras et Hyrox"
       },
       "excerpt": {
         "en": "Rina Atienza used to avoid treadmills—now she uses one to train for everything",
-        "fr": ""
+        "fr": "Selon Canadian Running Magazine, Rina Atienza est passée de l'évitement des tapis de course à leur utilisation pour s'entraîner aux marathons, ultras et Hyrox."
       },
       "author": "Canadian Running in partnership with Peloton",
       "publishedAt": "2026-12-26",
@@ -255,7 +255,7 @@
           "paragraphs": [
             {
               "en": "Rina Atienza used to avoid treadmills—now she uses one to train for everything",
-              "fr": ""
+              "fr": "Selon Canadian Running Magazine, Rina Atienza est passée de l'évitement des tapis de course à leur utilisation pour s'entraîner aux marathons, ultras et Hyrox."
             }
           ]
         }
