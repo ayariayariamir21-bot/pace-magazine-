@@ -15,9 +15,11 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PENDING_PATH = path.resolve(__dirname, '../src/data/pendingArticles.json');
 
 const API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const MODEL = (process.env.GEMINI_MODEL || 'gemini-flash-latest').trim();
+const MODELS = process.env.GEMINI_MODEL
+  ? [process.env.GEMINI_MODEL.trim()]
+  : ['gemini-flash-lite-latest', 'gemini-flash-latest'];
 const MAX_ITEMS = Math.max(1, Number(process.env.MAX_AI_ITEMS || 5));
-const REQUEST_TIMEOUT_MS = 20_000;
+const REQUEST_TIMEOUT_MS = 35_000;
 
 const VALID_CATEGORIES = new Set([
   'news',
@@ -73,8 +75,8 @@ function parseAiJson(rawText) {
   return parsed;
 }
 
-async function callGemini(prompt) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent?key=${encodeURIComponent(API_KEY)}`;
+async function callGeminiOnce(model, prompt) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(API_KEY)}`;
   const res = await fetch(url, {
     method: 'POST',
     signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
@@ -90,15 +92,27 @@ async function callGemini(prompt) {
 
   if (!res.ok) {
     const body = await res.text().catch(() => '');
-    throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 140)}`);
+    throw new Error(`${model} HTTP ${res.status}: ${body.slice(0, 140)}`);
   }
 
   const data = await res.json();
   const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!text) {
-    throw new Error('Empty Gemini response.');
+    throw new Error(`Empty response from ${model}.`);
   }
   return parseAiJson(text);
+}
+
+async function callGemini(prompt) {
+  let lastError;
+  for (const model of MODELS) {
+    try {
+      return await callGeminiOnce(model, prompt);
+    } catch (error) {
+      lastError = error;
+    }
+  }
+  throw lastError || new Error('All Gemini models failed.');
 }
 
 async function run() {
@@ -174,13 +188,13 @@ async function run() {
   }
 
   console.log(
-    `[AI] Complete — enriched: ${enrichedCount} | errors: ${errorCount} | model: ${MODEL}`,
+    `[AI] Complete — enriched: ${enrichedCount} | errors: ${errorCount} | models: ${MODELS.join(', ')}`,
   );
 
   if (process.env.GITHUB_STEP_SUMMARY) {
     const lines = [
       '### PACE MAGAZINE — AI Enrichment Report',
-      `- Model: \`${MODEL}\``,
+      `- Models: \`${MODELS.join(', ')}\``,
       `- Enriched (pending_review, never auto-published): **${enrichedCount}**`,
       `- Errors: **${errorCount}**`,
     ];
