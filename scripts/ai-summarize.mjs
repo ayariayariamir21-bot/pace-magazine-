@@ -15,7 +15,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PENDING_PATH = path.resolve(__dirname, '../src/data/pendingArticles.json');
 
 const API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const MODEL = (process.env.GEMINI_MODEL || 'gemini-2.5-flash').trim();
+const MODEL = (process.env.GEMINI_MODEL || 'gemini-flash-latest').trim();
 const MAX_ITEMS = Math.max(1, Number(process.env.MAX_AI_ITEMS || 5));
 const REQUEST_TIMEOUT_MS = 20_000;
 
