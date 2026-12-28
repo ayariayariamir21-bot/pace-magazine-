@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:56:50.570Z",
+  "generatedAt": "2026-12-28T05:50:06.870Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 2
+      "addedToQueue": 0
     },
     {
       "sourceId": "distances-plus",
@@ -47,10 +47,94 @@
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
       "rawCount": 9,
-      "addedToQueue": 0
+      "addedToQueue": 2
     }
   ],
   "articles": [
+    {
+      "id": "rss-canadian-running-1yy9q18",
+      "slug": "canadian-running-south-korea-restricts-trail-races-in-national-parks-for-10-years-1yy9",
+      "category": "trail",
+      "title": {
+        "en": "South Korea restricts trail races in national parks for 10 years",
+        "fr": "La Corée du Sud restreint les courses de sentier dans les parcs nationaux pendant 10 ans"
+      },
+      "excerpt": {
+        "en": "Starting Jan. 1, organized trail races will be restricted to protect wildlife and sensitive ecosystems",
+        "fr": "Selon Canadian Running Magazine, la Corée du Sud restreint les courses de sentier organisées dans les parcs nationaux pour une durée de 10 ans à compter du 1er janvier afin de protéger la faune et les écosystèmes."
+      },
+      "author": "Sarah Sussman",
+      "publishedAt": "2026-12-27",
+      "fetchedAt": "2026-12-28T05:49:55.425Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "South Korea restricts trail races in national parks for 10 years",
+        "fr": "South Korea restricts trail races in national parks for 10 years"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/south-korea-restricts-trail-races-in-national-parks-for-10-years/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Starting Jan. 1, organized trail races will be restricted to protect wildlife and sensitive ecosystems",
+              "fr": "Selon Canadian Running Magazine, la Corée du Sud restreint les courses de sentier organisées dans les parcs nationaux pour une durée de 10 ans à compter du 1er janvier afin de protéger la faune et les écosystèmes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9q08",
+      "slug": "canadian-running-hamilton-s-boxing-day-run-celebrates-103rd-edition-with-new-champions-1yy9",
+      "category": "marathons",
+      "title": {
+        "en": "Hamilton’s Boxing Day Run celebrates 103rd edition with new champions",
+        "fr": "La course du lendemain de Noël à Hamilton célèbre sa 103e édition avec de nouveaux champions"
+      },
+      "excerpt": {
+        "en": "Logan Martineau and Erin Mawhinney won Canada's second-oldest road race, which has been a holiday tradition for more than a century",
+        "fr": "Logan Martineau et Erin Mawhinney ont remporté la deuxième plus ancienne course sur route du Canada, qui célébrait sa 103e édition. Source: Canadian Running Magazine."
+      },
+      "author": "Sarah Sussman",
+      "publishedAt": "2026-12-27",
+      "fetchedAt": "2026-12-28T05:49:55.425Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Hamilton’s Boxing Day Run celebrates 103rd edition with new champions",
+        "fr": "Hamilton’s Boxing Day Run celebrates 103rd edition with new champions"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/hamiltons-boxing-day-run-celebrates-103rd-edition-with-new-champions/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Logan Martineau and Erin Mawhinney won Canada's second-oldest road race, which has been a holiday tradition for more than a century",
+              "fr": "Logan Martineau et Erin Mawhinney ont remporté la deuxième plus ancienne course sur route du Canada, qui célébrait sa 103e édition. Source: Canadian Running Magazine."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-athletics-weekly-h9i2nj",
       "slug": "athletics-weekly-2026-review-the-best-of-endurance-running-on-the-track-h9i2",
@@ -393,11 +477,11 @@
       "category": "gear",
       "title": {
         "en": "We like the Mizuno Hyperwarp Pacer, but it has one serious flaw",
-        "fr": ""
+        "fr": "Nous aimons la Mizuno Hyperwarp Pacer, mais elle a un défaut sérieux"
       },
       "excerpt": {
         "en": "Read the original story on Believe in the Run.",
-        "fr": ""
+        "fr": "Believe in the Run teste la Mizuno Hyperwarp Pacer et note qu'elle est appréciée malgré un défaut sérieux."
       },
       "author": "Kaleb Kabakjian",
       "publishedAt": "2026-12-24",
@@ -423,7 +507,7 @@
           "paragraphs": [
             {
               "en": "Read the original story on Believe in the Run.",
-              "fr": ""
+              "fr": "Believe in the Run teste la Mizuno Hyperwarp Pacer et note qu'elle est appréciée malgré un défaut sérieux."
             }
           ]
         }
@@ -432,14 +516,14 @@
     {
       "id": "rss-canadian-running-1yy9pd4",
       "slug": "canadian-running-how-not-to-be-an-insufferable-runner-over-the-holidays-1yy9",
-      "category": "news",
+      "category": "training",
       "title": {
         "en": "How not to be an insufferable runner over the holidays",
-        "fr": ""
+        "fr": "Comment ne pas être un coureur insupportable pendant les fêtes"
       },
       "excerpt": {
         "en": "A little festive etiquette goes a long way",
-        "fr": ""
+        "fr": "Selon Canadian Running Magazine, un peu d'etiquette festive contribue grandement a rendre les coureurs tolerables pendant les fetes."
       },
       "author": "Sarah Sussman",
       "publishedAt": "2026-12-24",
@@ -465,7 +549,7 @@
           "paragraphs": [
             {
               "en": "A little festive etiquette goes a long way",
-              "fr": ""
+              "fr": "Selon Canadian Running Magazine, un peu d'etiquette festive contribue grandement a rendre les coureurs tolerables pendant les fetes."
             }
           ]
         }
@@ -477,11 +561,11 @@
       "category": "news",
       "title": {
         "en": "IOC quietly tightens restrictions on female athlete eligibility",
-        "fr": ""
+        "fr": "Le CIO durcit discrètement les restrictions sur l'éligibilité des athlètes féminines"
       },
       "excerpt": {
         "en": "The updated guide outlines the sports governing body's revised criteria for female-category events and establishes a framework for biological testing of athletes",
-        "fr": ""
+        "fr": "Le CIO a mis à jour ses lignes directrices, révisant les critères pour les épreuves féminines et établissant un cadre de tests biologiques, selon Canadian Running Magazine."
       },
       "author": "Hayden West",
       "publishedAt": "2026-12-24",
@@ -507,7 +591,7 @@
           "paragraphs": [
             {
               "en": "The updated guide outlines the sports governing body's revised criteria for female-category events and establishes a framework for biological testing of athletes",
-              "fr": ""
+              "fr": "Le CIO a mis à jour ses lignes directrices, révisant les critères pour les épreuves féminines et établissant un cadre de tests biologiques, selon Canadian Running Magazine."
             }
           ]
         }
