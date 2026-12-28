@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:50:06.870Z",
+  "generatedAt": "2026-12-28T22:15:37.461Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "dcrainmaker",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 0
+      "addedToQueue": 3
     },
     {
       "sourceId": "distances-plus",
@@ -39,7 +39,7 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "canadian-running",
@@ -47,10 +47,262 @@
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
       "rawCount": 9,
-      "addedToQueue": 2
+      "addedToQueue": 1
     }
   ],
   "articles": [
+    {
+      "id": "rss-irunfar-dynivs",
+      "slug": "irunfar-say-hello-to-speed-on-the-trails-dyni",
+      "category": "trail",
+      "title": {
+        "en": "Say Hello To Speed on the Trails",
+        "fr": "Dites bonjour à la vitesse sur les sentiers"
+      },
+      "excerpt": {
+        "en": "A look into the ever-increasing speed of running — on trails, roads, and the track. Say Hello To Speed on the Trails by Guest Writer.",
+        "fr": "iRunFar publie un éditorial examinant la vitesse toujours croissante de la course sur sentiers, sur route et sur piste."
+      },
+      "author": "Guest Writer",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-28T22:15:26.333Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Say Hello To Speed on the Trails",
+        "fr": "Say Hello To Speed on the Trails"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/say-hello-to-speed-on-the-trails",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "A look into the ever-increasing speed of running — on trails, roads, and the track. Say Hello To Speed on the Trails by Guest Writer.",
+              "fr": "iRunFar publie un éditorial examinant la vitesse toujours croissante de la course sur sentiers, sur route et sur piste."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i42b",
+      "slug": "athletics-weekly-patrick-dever-and-louise-small-win-ribble-valley-10km-h9i4",
+      "category": "news",
+      "title": {
+        "en": "Patrick Dever and Louise Small win Ribble Valley 10km",
+        "fr": "Patrick Dever et Louise Small remportent le 10km de Ribble Valley"
+      },
+      "excerpt": {
+        "en": "Marathon man takes the North of England title on his return to racing, while a 15-year-old leads the way in",
+        "fr": "Patrick Dever et Louise Small ont remporté le 10km de Ribble Valley, Dever décrochant le titre du Nord de l'Angleterre pour son retour à la compétition. Source : Athletics Weekly."
+      },
+      "author": "Martin Duff",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-28T22:15:26.333Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Patrick Dever and Louise Small win Ribble Valley 10km",
+        "fr": "Patrick Dever and Louise Small win Ribble Valley 10km"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/patrick-dever-and-louise-small-win-ribble-valley-10km-1040014720/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Marathon man takes the North of England title on his return to racing, while a 15-year-old leads the way in",
+              "fr": "Patrick Dever et Louise Small ont remporté le 10km de Ribble Valley, Dever décrochant le titre du Nord de l'Angleterre pour son retour à la compétition. Source : Athletics Weekly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i39y",
+      "slug": "athletics-weekly-remembering-the-athletics-figures-who-died-in-2026-h9i3",
+      "category": "news",
+      "title": {
+        "en": "Remembering the athletics figures who died in 2026",
+        "fr": "Hommage aux figures de l'athlétisme décédées en 2026"
+      },
+      "excerpt": {
+        "en": "Ciara Mageean’s courage touched people far beyond the track and hers is among many losses felt deeply by the sport",
+        "fr": "Athletics Weekly rend hommage aux figures marquantes du sport décédées en 2026, soulignant que la perte d'athlètes comme Ciara Mageean a touché bien au-delà de la piste."
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-28T22:15:26.333Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Remembering the athletics figures who died in 2026",
+        "fr": "Remembering the athletics figures who died in 2026"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/remembering-the-athletics-figures-who-died-in-2026-1040014602/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Ciara Mageean’s courage touched people far beyond the track and hers is among many losses felt deeply by the sport",
+              "fr": "Athletics Weekly rend hommage aux figures marquantes du sport décédées en 2026, soulignant que la perte d'athlètes comme Ciara Mageean a touché bien au-delà de la piste."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2nk",
+      "slug": "athletics-weekly-2026-review-the-best-of-road-running-h9i2",
+      "category": "gear",
+      "title": {
+        "en": "2026 review: the best of road running",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Sabastian Sawe broke two hours in London, world records fell from Lisbon to Buenos Aires and Britain’s marathon men produced",
+        "fr": ""
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-28T22:15:26.333Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2026 review: the best of road running",
+        "fr": "2026 review: the best of road running"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/2026-review-the-best-of-road-running-1040014552/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Sabastian Sawe broke two hours in London, world records fell from Lisbon to Buenos Aires and Britain’s marathon men produced",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-1d2lioc",
+      "slug": "believe-in-the-run-here-s-what-makes-the-saucony-guide-20-a-top-pick-for-walkers-1d2l",
+      "category": "gear",
+      "title": {
+        "en": "Here's what makes the Saucony Guide 20 a top pick for walkers",
+        "fr": "Voici ce qui fait de la Saucony Guide 20 un choix de premier ordre pour les marcheurs"
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": "Selon Believe in the Run, la Saucony Guide 20 s'impose comme une chaussure de choix pour les marcheurs."
+      },
+      "author": "Chad Zimmermann",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-28T22:15:26.333Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Here's what makes the Saucony Guide 20 a top pick for walkers",
+        "fr": "Here's what makes the Saucony Guide 20 a top pick for walkers"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/saucony-guide-20-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": "Selon Believe in the Run, la Saucony Guide 20 s'impose comme une chaussure de choix pour les marcheurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9q2r",
+      "slug": "canadian-running-ultrarunner-stripped-of-100k-win-in-china-over-missing-charging-cable-1yy9",
+      "category": "gear",
+      "title": {
+        "en": "Ultrarunner stripped of 100K win in China over missing charging cable",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "China's Chen Lin is challenging her disqualification, arguing that she passed three previous mandatory gear checks during the event",
+        "fr": ""
+      },
+      "author": "Keeley Milne",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-28T22:15:26.333Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Ultrarunner stripped of 100K win in China over missing charging cable",
+        "fr": "Ultrarunner stripped of 100K win in China over missing charging cable"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/trail-running/ultrarunner-stripped-of-100k-win-in-china-over-missing-charging-cable/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "China's Chen Lin is challenging her disqualification, arguing that she passed three previous mandatory gear checks during the event",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-canadian-running-1yy9q18",
       "slug": "canadian-running-south-korea-restricts-trail-races-in-national-parks-for-10-years-1yy9",
