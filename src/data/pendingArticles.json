@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:15:37.461Z",
+  "generatedAt": "2026-12-29T06:50:03.962Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "dcrainmaker",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 3
+      "addedToQueue": 1
     },
     {
       "sourceId": "distances-plus",
@@ -39,7 +39,7 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "canadian-running",
@@ -51,6 +51,90 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-athletics-weekly-h9i2nl",
+      "slug": "athletics-weekly-2026-review-the-best-of-off-road-running-h9i2",
+      "category": "trail",
+      "title": {
+        "en": "2026 review: the best of off-road running",
+        "fr": "Bilan 2026 : le meilleur de la course hors route"
+      },
+      "excerpt": {
+        "en": "A world cross-country hat-trick in Florida, European gold in the mud of Belgrade and a record-breaking but storm-hit UTMB –",
+        "fr": "Athletics Weekly passe en revue les faits marquants de la course hors route en 2026, avec notamment un triplé mondial de cross-country en Floride, de l'or européen à Belgrade et un UTMB record frappé par la tempête."
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T06:49:41.711Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2026 review: the best of off-road running",
+        "fr": "2026 review: the best of off-road running"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/2026-review-the-best-of-off-road-running-1040014553/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "A world cross-country hat-trick in Florida, European gold in the mud of Belgrade and a record-breaking but storm-hit UTMB –",
+              "fr": "Athletics Weekly passe en revue les faits marquants de la course hors route en 2026, avec notamment un triplé mondial de cross-country en Floride, de l'or européen à Belgrade et un UTMB record frappé par la tempête."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9q30",
+      "slug": "canadian-running-french-marathon-champion-passes-more-than-1-000-runners-to-win-10k-1yy9",
+      "category": "news",
+      "title": {
+        "en": "French marathon champion passes more than 1,000 runners to win 10K",
+        "fr": "La championne française de marathon dépasse plus de 1 000 coureurs pour remporter un 10 km"
+      },
+      "excerpt": {
+        "en": "Breast cancer survivor Anaïs Quemener started at the back of Sunday's race in France, raising money for a cancer support centre with every runner she passed",
+        "fr": "Selon Canadian Running Magazine, la survivante du cancer du sein et championne française de marathon Anaïs Quemener est partie de l'arrière lors d'un 10 km en France pour amasser des fonds."
+      },
+      "author": "Keeley Milne",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-29T06:49:41.711Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "French marathon champion passes more than 1,000 runners to win 10K",
+        "fr": "French marathon champion passes more than 1,000 runners to win 10K"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/french-marathon-champion-passes-more-than-1000-runners-to-win-10k/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Breast cancer survivor Anaïs Quemener started at the back of Sunday's race in France, raising money for a cancer support centre with every runner she passed",
+              "fr": "Selon Canadian Running Magazine, la survivante du cancer du sein et championne française de marathon Anaïs Quemener est partie de l'arrière lors d'un 10 km en France pour amasser des fonds."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-irunfar-dynivs",
       "slug": "irunfar-say-hello-to-speed-on-the-trails-dyni",
@@ -180,14 +264,14 @@
     {
       "id": "rss-athletics-weekly-h9i2nk",
       "slug": "athletics-weekly-2026-review-the-best-of-road-running-h9i2",
-      "category": "gear",
+      "category": "news",
       "title": {
         "en": "2026 review: the best of road running",
-        "fr": ""
+        "fr": "Bilan 2026 : Le meilleur de la course sur route"
       },
       "excerpt": {
         "en": "Sabastian Sawe broke two hours in London, world records fell from Lisbon to Buenos Aires and Britain’s marathon men produced",
-        "fr": ""
+        "fr": "Athletics Weekly rapporte que la saison de course sur route 2026 a été marquée par le passage sous la barre des deux heures de Sabastian Sawe à Londres, de multiples records mondiaux et de superbes performances des marathoniens britanniques."
       },
       "author": "Athletics Weekly",
       "publishedAt": "2026-12-28",
@@ -213,7 +297,7 @@
           "paragraphs": [
             {
               "en": "Sabastian Sawe broke two hours in London, world records fell from Lisbon to Buenos Aires and Britain’s marathon men produced",
-              "fr": ""
+              "fr": "Athletics Weekly rapporte que la saison de course sur route 2026 a été marquée par le passage sous la barre des deux heures de Sabastian Sawe à Londres, de multiples records mondiaux et de superbes performances des marathoniens britanniques."
             }
           ]
         }
@@ -264,14 +348,14 @@
     {
       "id": "rss-canadian-running-1yy9q2r",
       "slug": "canadian-running-ultrarunner-stripped-of-100k-win-in-china-over-missing-charging-cable-1yy9",
-      "category": "gear",
+      "category": "trail",
       "title": {
         "en": "Ultrarunner stripped of 100K win in China over missing charging cable",
-        "fr": ""
+        "fr": "Une ultra-marathonienne privée de sa victoire sur 100K en Chine à cause d'un câble de recharge manquant"
       },
       "excerpt": {
         "en": "China's Chen Lin is challenging her disqualification, arguing that she passed three previous mandatory gear checks during the event",
-        "fr": ""
+        "fr": "Selon Canadian Running Magazine, la Chinoise Chen Lin conteste sa disqualification d'une course de 100K en raison d'un câble de recharge manquant, affirmant avoir réussi les contrôles précédents."
       },
       "author": "Keeley Milne",
       "publishedAt": "2026-12-28",
@@ -297,7 +381,7 @@
           "paragraphs": [
             {
               "en": "China's Chen Lin is challenging her disqualification, arguing that she passed three previous mandatory gear checks during the event",
-              "fr": ""
+              "fr": "Selon Canadian Running Magazine, la Chinoise Chen Lin conteste sa disqualification d'une course de 100K en raison d'un câble de recharge manquant, affirmant avoir réussi les contrôles précédents."
             }
           ]
         }
@@ -852,14 +936,14 @@
     {
       "id": "rss-canadian-running-1yy9oh9",
       "slug": "canadian-running-how-to-get-your-strava-year-in-sport-for-free-1yy9",
-      "category": "news",
+      "category": "technology",
       "title": {
         "en": "How to get your Strava Year in Sport for free",
-        "fr": ""
+        "fr": "Comment obtenir votre bilan Strava Year in Sport gratuitement"
       },
       "excerpt": {
         "en": "The platform's recap requires a paid subscription, but no-cost alternatives generate shareable graphics from your existing activity data",
-        "fr": ""
+        "fr": "Selon Canadian Running Magazine, bien que le récapitulatif officiel de Strava nécessite un abonnement payant, des solutions gratuites permettent de générer des graphiques partageables à partir de vos données d'activité."
       },
       "author": "Sarah Sussman",
       "publishedAt": "2026-12-24",
@@ -885,7 +969,7 @@
           "paragraphs": [
             {
               "en": "The platform's recap requires a paid subscription, but no-cost alternatives generate shareable graphics from your existing activity data",
-              "fr": ""
+              "fr": "Selon Canadian Running Magazine, bien que le récapitulatif officiel de Strava nécessite un abonnement payant, des solutions gratuites permettent de générer des graphiques partageables à partir de vos données d'activité."
             }
           ]
         }
