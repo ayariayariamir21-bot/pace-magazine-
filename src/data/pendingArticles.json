@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:50:03.962Z",
+  "generatedAt": "2026-12-29T19:50:23.931Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "dcrainmaker",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 1
+      "addedToQueue": 3
     },
     {
       "sourceId": "distances-plus",
@@ -39,7 +39,7 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "canadian-running",
@@ -47,10 +47,304 @@
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
       "rawCount": 9,
-      "addedToQueue": 1
+      "addedToQueue": 2
     }
   ],
   "articles": [
+    {
+      "id": "rss-irunfar-dynivt",
+      "slug": "irunfar-smith-pov-sunglasses-review-dyni",
+      "category": "gear",
+      "title": {
+        "en": "Smith POV Sunglasses Review",
+        "fr": "Test des lunettes de soleil Smith POV"
+      },
+      "excerpt": {
+        "en": "An in-depth review of the Smith POV running sunglasses. Smith POV Sunglasses Review by Kristin Zosel.",
+        "fr": "Un test approfondi des lunettes de soleil de course Smith POV, tel que rapporté par iRunFar et rédigé par Kristin Zosel."
+      },
+      "author": "Kristin Zosel",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T19:50:04.206Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Smith POV Sunglasses Review",
+        "fr": "Smith POV Sunglasses Review"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/smith-pov-review",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "An in-depth review of the Smith POV running sunglasses. Smith POV Sunglasses Review by Kristin Zosel.",
+              "fr": "Un test approfondi des lunettes de soleil de course Smith POV, tel que rapporté par iRunFar et rédigé par Kristin Zosel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i42i",
+      "slug": "athletics-weekly-quotes-of-the-year-2026-h9i4",
+      "category": "news",
+      "title": {
+        "en": "Quotes of the year 2026",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "From kitchens full of chefs to an exploding foot, here is what the stars of track, field and road had",
+        "fr": ""
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T19:50:04.206Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Quotes of the year 2026",
+        "fr": "Quotes of the year 2026"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/quotes-of-the-year-2026-1040014727/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "From kitchens full of chefs to an exploding foot, here is what the stars of track, field and road had",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2mw",
+      "slug": "athletics-weekly-2026-review-the-best-of-the-jumps-h9i2",
+      "category": "news",
+      "title": {
+        "en": "2026 review: the best of the jumps",
+        "fr": "Bilan 2026 : Le meilleur des sauts"
+      },
+      "excerpt": {
+        "en": "Mondo Duplantis raised the bar again, Gianmarco Tamberi turned back the clock and Jazmin Sawyers completed a remarkable comeback in",
+        "fr": "Selon Athletics Weekly, Mondo Duplantis a encore elevé la barre, Gianmarco Tamberi a remué le temps et Jazmin Sawyers a accompli un retour remarquable."
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T19:50:04.206Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2026 review: the best of the jumps",
+        "fr": "2026 review: the best of the jumps"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/2026-review-the-best-of-the-jumps-1040014549/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Mondo Duplantis raised the bar again, Gianmarco Tamberi turned back the clock and Jazmin Sawyers completed a remarkable comeback in",
+              "fr": "Selon Athletics Weekly, Mondo Duplantis a encore elevé la barre, Gianmarco Tamberi a remué le temps et Jazmin Sawyers a accompli un retour remarquable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2k6",
+      "slug": "athletics-weekly-2027-athletics-fixtures-calendar-h9i2",
+      "category": "news",
+      "title": {
+        "en": "2027 athletics fixtures calendar",
+        "fr": "Calendrier des compétitions d'athlétisme 2027"
+      },
+      "excerpt": {
+        "en": "We look forward to the top events in the UK and around the world in a year when the focal",
+        "fr": "Athletics Weekly présente un aperçu des principaux événements au Royaume-Uni et dans le monde du calendrier 2027. (Source: Athletics Weekly)"
+      },
+      "author": "Athletics Weekly",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T19:50:04.206Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2027 athletics fixtures calendar",
+        "fr": "2027 athletics fixtures calendar"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/meetings/2027-athletics-fixtures-calendar-1040014514/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "We look forward to the top events in the UK and around the world in a year when the focal",
+              "fr": "Athletics Weekly présente un aperçu des principaux événements au Royaume-Uni et dans le monde du calendrier 2027. (Source: Athletics Weekly)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-j7604x",
+      "slug": "believe-in-the-run-this-is-mizuno-s-best-racing-shoe-but-you-can-t-buy-it-j760",
+      "category": "gear",
+      "title": {
+        "en": "This is Mizuno's best racing shoe (but you can't buy it)",
+        "fr": "Voici la meilleure chaussure de course de Mizuno (mais vous ne pouvez pas l'acheter)"
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": "Selon Believe in the Run, ce modèle est la meilleure chaussure de course de Mizuno, mais elle est actuellement introuvable à l'achat."
+      },
+      "author": "Thomas Neuberger",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T19:50:04.206Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "This is Mizuno's best racing shoe (but you can't buy it)",
+        "fr": "This is Mizuno's best racing shoe (but you can't buy it)"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-96-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": "Selon Believe in the Run, ce modèle est la meilleure chaussure de course de Mizuno, mais elle est actuellement introuvable à l'achat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9qmk",
+      "slug": "canadian-running-influencer-banned-from-taipei-marathon-after-fake-sub-three-hour-finish-1yy9",
+      "category": "marathons",
+      "title": {
+        "en": "Influencer banned from Taipei Marathon after fake sub-three-hour finish",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Dogon Lee apologized after cutting the course short by following the half-marathon route",
+        "fr": ""
+      },
+      "author": "Sarah Sussman",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T19:50:04.206Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Influencer banned from Taipei Marathon after fake sub-three-hour finish",
+        "fr": "Influencer banned from Taipei Marathon after fake sub-three-hour finish"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/influencer-banned-from-taipei-marathon-after-fake-sub-three-hour-finish/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Dogon Lee apologized after cutting the course short by following the half-marathon route",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9qms",
+      "slug": "canadian-running-veteran-u-s-ultrarunner-discusses-return-to-running-after-cardiac-arrest-1yy9",
+      "category": "trail",
+      "title": {
+        "en": "Veteran U.S. ultrarunner discusses return to running after cardiac arrest at UTMB",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Jeff Browning opens up about his recovery and why he believes ultrarunners need to spend less time racing",
+        "fr": ""
+      },
+      "author": "Keeley Milne",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-29T19:50:04.206Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Veteran U.S. ultrarunner discusses return to running after cardiac arrest at UTMB",
+        "fr": "Veteran U.S. ultrarunner discusses return to running after cardiac arrest at UTMB"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/trail-running/veteran-u-s-ultrarunner-discusses-return-to-running-after-cardiac-arrest-at-utmb/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Jeff Browning opens up about his recovery and why he believes ultrarunners need to spend less time racing",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-athletics-weekly-h9i2nl",
       "slug": "athletics-weekly-2026-review-the-best-of-off-road-running-h9i2",
