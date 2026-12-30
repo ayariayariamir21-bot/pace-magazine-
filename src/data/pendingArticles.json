@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:53:11.831Z",
+  "generatedAt": "2026-12-30T19:20:10.667Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "dcrainmaker",
@@ -39,18 +39,228 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "canadian-running",
       "sourceName": "Canadian Running Magazine",
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
-      "rawCount": 0,
-      "addedToQueue": 0
+      "rawCount": 9,
+      "addedToQueue": 5
     }
   ],
   "articles": [
+    {
+      "id": "rss-irunfar-dynitz",
+      "slug": "irunfar-one-last-time-a-conversation-with-emelie-forsberg-dyni",
+      "category": "trail",
+      "title": {
+        "en": "One Last Time: A Conversation with Emelie Forsberg",
+        "fr": "Une dernière fois : un entretien avec Emelie Forsberg"
+      },
+      "excerpt": {
+        "en": "Emelie Forsberg embarks on her final three years of pro racing with a singular goal. One Last Time: A Conversation with Emelie Forsberg by Eszter Horanyi.",
+        "fr": "Selon iRunFar, Emelie Forsberg entame ses trois dernières années de course professionnelle avec un objectif unique, comme le relate un entretien mené par Eszter Horanyi."
+      },
+      "author": "Eszter Horanyi",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "One Last Time: A Conversation with Emelie Forsberg",
+        "fr": "One Last Time: A Conversation with Emelie Forsberg"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/emelie-forsberg-profile",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "Emelie Forsberg embarks on her final three years of pro racing with a singular goal. One Last Time: A Conversation with Emelie Forsberg by Eszter Horanyi.",
+              "fr": "Selon iRunFar, Emelie Forsberg entame ses trois dernières années de course professionnelle avec un objectif unique, comme le relate un entretien mené par Eszter Horanyi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i2nm",
+      "slug": "athletics-weekly-2026-the-year-in-athletics-h9i2",
+      "category": "news",
+      "title": {
+        "en": "2026: the year in athletics",
+        "fr": "2026 : L'année de l'athlétisme"
+      },
+      "excerpt": {
+        "en": "A sub-two-hour marathon, a mile world record in London and a golden summer of home championships – AW looks back",
+        "fr": "Athletics Weekly revient sur une année mémorable marquée par un marathon sous les deux heures, un record du monde du mile à Londres et un été de championnats."
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "2026: the year in athletics",
+        "fr": "2026: the year in athletics"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/2026-the-year-in-athletics-1040014554/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "A sub-two-hour marathon, a mile world record in London and a golden summer of home championships – AW looks back",
+              "fr": "Athletics Weekly revient sur une année mémorable marquée par un marathon sous les deux heures, un record du monde du mile à Londres et un été de championnats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-qi8khd",
+      "slug": "believe-in-the-run-mizuno-hyperwarp-pure-2-review-pure-unfiltered-fun-qi8k",
+      "category": "gear",
+      "title": {
+        "en": "Mizuno Hyperwarp Pure 2 Review: Pure, unfiltered fun",
+        "fr": "Test de la Mizuno Hyperwarp Pure 2 : Du plaisir à l'état pur"
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": "Believe in the Run teste la Mizuno Hyperwarp Pure 2 et qualifie l'expérience de course de plaisir pur et sans filtre, selon leur dernière publication."
+      },
+      "author": "Meaghan Murray",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Mizuno Hyperwarp Pure 2 Review: Pure, unfiltered fun",
+        "fr": "Mizuno Hyperwarp Pure 2 Review: Pure, unfiltered fun"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pure-2-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": "Believe in the Run teste la Mizuno Hyperwarp Pure 2 et qualifie l'expérience de course de plaisir pur et sans filtre, selon leur dernière publication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy8g4o",
+      "slug": "canadian-running-shoe-review-altra-vanish-carbon-3-1yy8",
+      "category": "gear",
+      "title": {
+        "en": "SHOE REVIEW: Altra Vanish Carbon 3",
+        "fr": "TEST DE CHAUSSURE : Altra Vanish Carbon 3"
+      },
+      "excerpt": {
+        "en": "Altra is taking another stab at designing a shoe for the very competitive road racing market",
+        "fr": "Altra tente une nouvelle fois de concevoir une chaussure pour le marché très compétitif de la course sur route, selon Canadian Running Magazine."
+      },
+      "author": "Michael Denomme",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "SHOE REVIEW: Altra Vanish Carbon 3",
+        "fr": "SHOE REVIEW: Altra Vanish Carbon 3"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/sections/gear/shoes/shoe-review-altra-vanish-carbon-3/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Altra is taking another stab at designing a shoe for the very competitive road racing market",
+              "fr": "Altra tente une nouvelle fois de concevoir une chaussure pour le marché très compétitif de la course sur route, selon Canadian Running Magazine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9qmr",
+      "slug": "canadian-running-olympian-who-competed-in-controversial-enhanced-games-dead-at-28-1yy9",
+      "category": "news",
+      "title": {
+        "en": "Olympian who competed in controversial Enhanced Games dead at 28",
+        "fr": "Un olympien ayant participé aux Jeux dopés controversés décédé à 28 ans"
+      },
+      "excerpt": {
+        "en": "Athletics South Africa announced on Christmas Day the death of 200m record holder Clarence Munyai",
+        "fr": "Selon Canadian Running Magazine et Athletics South Africa, l'athlète olympique et détenteur du record du 200m Clarence Munyai est décédé à 28 ans."
+      },
+      "author": "Will Kennedy",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Olympian who competed in controversial Enhanced Games dead at 28",
+        "fr": "Olympian who competed in controversial Enhanced Games dead at 28"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/olympian-who-competed-in-controversial-enhanced-games-dead-at-28/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Athletics South Africa announced on Christmas Day the death of 200m record holder Clarence Munyai",
+              "fr": "Selon Canadian Running Magazine et Athletics South Africa, l'athlète olympique et détenteur du record du 200m Clarence Munyai est décédé à 28 ans."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-athletics-weekly-h9i41o",
       "slug": "athletics-weekly-greg-kelly-chases-new-year-sprint-hat-trick-the-hard-way-h9i4",
@@ -88,6 +298,132 @@
             {
               "en": "The two-time winner starts from scratch at Musselburgh on January 1 as one of the oldest races in athletics returns",
               "fr": "Le double vainqueur Greg Kelly vise un triplé au New Year Sprint en partant de zéro à Musselburgh le 1er janvier, selon Athletics Weekly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9qq0",
+      "slug": "canadian-running-india-takes-aim-at-doping-with-potential-10-year-prison-sentences-1yy9",
+      "category": "news",
+      "title": {
+        "en": "India takes aim at doping with potential 10-year prison sentences",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Suppliers and coaches could face jail time and fines under proposed anti-doping legislation",
+        "fr": ""
+      },
+      "author": "Sarah Sussman",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "India takes aim at doping with potential 10-year prison sentences",
+        "fr": "India takes aim at doping with potential 10-year prison sentences"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/india-takes-aim-at-doping-with-potential-10-year-prison-sentences/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Suppliers and coaches could face jail time and fines under proposed anti-doping legislation",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9pc9",
+      "slug": "canadian-running-marathon-times-are-getting-faster-at-an-unprecedented-rate-1yy9",
+      "category": "marathons",
+      "title": {
+        "en": "Marathon times are getting faster at an unprecedented rate",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "The depth of elite marathon times improved in 2026, but how did Canadians stack up?",
+        "fr": ""
+      },
+      "author": "Will Kennedy",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Marathon times are getting faster at an unprecedented rate",
+        "fr": "Marathon times are getting faster at an unprecedented rate"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/marathon-times-are-getting-faster-at-an-unprecedented-rate/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "The depth of elite marathon times improved in 2026, but how did Canadians stack up?",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9my7",
+      "slug": "canadian-running-at-80-this-ontario-runner-is-still-crushing-records-1yy9",
+      "category": "news",
+      "title": {
+        "en": "At 80, this Ontario runner is still crushing records",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Canadian record-holder Nancy Wells shares how she trains to keep running fast",
+        "fr": ""
+      },
+      "author": "Keeley Milne",
+      "publishedAt": "2026-12-29",
+      "fetchedAt": "2026-12-30T19:19:50.000Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "At 80, this Ontario runner is still crushing records",
+        "fr": "At 80, this Ontario runner is still crushing records"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/at-80-this-ontario-runner-is-still-crushing-records/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Canadian record-holder Nancy Wells shares how she trains to keep running fast",
+              "fr": ""
             }
           ]
         }
