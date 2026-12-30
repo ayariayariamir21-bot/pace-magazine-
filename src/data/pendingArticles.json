@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:50:23.931Z",
+  "generatedAt": "2026-12-30T05:53:11.831Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "dcrainmaker",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 3
+      "addedToQueue": 1
     },
     {
       "sourceId": "distances-plus",
@@ -39,18 +39,60 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "canadian-running",
       "sourceName": "Canadian Running Magazine",
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
-      "rawCount": 9,
-      "addedToQueue": 2
+      "rawCount": 0,
+      "addedToQueue": 0
     }
   ],
   "articles": [
+    {
+      "id": "rss-athletics-weekly-h9i41o",
+      "slug": "athletics-weekly-greg-kelly-chases-new-year-sprint-hat-trick-the-hard-way-h9i4",
+      "category": "news",
+      "title": {
+        "en": "Greg Kelly chases New Year Sprint hat-trick the hard way",
+        "fr": "Greg Kelly vise un triplé au New Year Sprint de la manière forte"
+      },
+      "excerpt": {
+        "en": "The two-time winner starts from scratch at Musselburgh on January 1 as one of the oldest races in athletics returns",
+        "fr": "Le double vainqueur Greg Kelly vise un triplé au New Year Sprint en partant de zéro à Musselburgh le 1er janvier, selon Athletics Weekly."
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-30T05:53:00.853Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Greg Kelly chases New Year Sprint hat-trick the hard way",
+        "fr": "Greg Kelly chases New Year Sprint hat-trick the hard way"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/meetings/greg-kelly-chases-new-year-sprint-hat-trick-the-hard-way-1040014718/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "The two-time winner starts from scratch at Musselburgh on January 1 as one of the oldest races in athletics returns",
+              "fr": "Le double vainqueur Greg Kelly vise un triplé au New Year Sprint en partant de zéro à Musselburgh le 1er janvier, selon Athletics Weekly."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-irunfar-dynivt",
       "slug": "irunfar-smith-pov-sunglasses-review-dyni",
@@ -99,11 +141,11 @@
       "category": "news",
       "title": {
         "en": "Quotes of the year 2026",
-        "fr": ""
+        "fr": "Citations de l'année 2026"
       },
       "excerpt": {
         "en": "From kitchens full of chefs to an exploding foot, here is what the stars of track, field and road had",
-        "fr": ""
+        "fr": "Athletics Weekly partage des citations marquantes des stars de la piste, des pelouses et de la route en 2026, évoquant divers incidents."
       },
       "author": "Jason Henderson",
       "publishedAt": "2026-12-29",
@@ -129,7 +171,7 @@
           "paragraphs": [
             {
               "en": "From kitchens full of chefs to an exploding foot, here is what the stars of track, field and road had",
-              "fr": ""
+              "fr": "Athletics Weekly partage des citations marquantes des stars de la piste, des pelouses et de la route en 2026, évoquant divers incidents."
             }
           ]
         }
@@ -267,11 +309,11 @@
       "category": "marathons",
       "title": {
         "en": "Influencer banned from Taipei Marathon after fake sub-three-hour finish",
-        "fr": ""
+        "fr": "Un influenceur banni du marathon de Taipei après un faux chrono sous les trois heures"
       },
       "excerpt": {
         "en": "Dogon Lee apologized after cutting the course short by following the half-marathon route",
-        "fr": ""
+        "fr": "Selon Canadian Running Magazine, l'influenceur Dogon Lee a été banni du marathon de Taipei après avoir raccourci le parcours et s'être excusé."
       },
       "author": "Sarah Sussman",
       "publishedAt": "2026-12-29",
@@ -297,7 +339,7 @@
           "paragraphs": [
             {
               "en": "Dogon Lee apologized after cutting the course short by following the half-marathon route",
-              "fr": ""
+              "fr": "Selon Canadian Running Magazine, l'influenceur Dogon Lee a été banni du marathon de Taipei après avoir raccourci le parcours et s'être excusé."
             }
           ]
         }
@@ -309,11 +351,11 @@
       "category": "trail",
       "title": {
         "en": "Veteran U.S. ultrarunner discusses return to running after cardiac arrest at UTMB",
-        "fr": ""
+        "fr": "Un ultrarunner américain chevronné discute de son retour à la course après un arrêt cardiaque à l'UTMB"
       },
       "excerpt": {
         "en": "Jeff Browning opens up about his recovery and why he believes ultrarunners need to spend less time racing",
-        "fr": ""
+        "fr": "Selon Canadian Running Magazine, l'ultrarunner américain chevronné Jeff Browning discute de sa récupération après un arrêt cardiaque à l'UTMB."
       },
       "author": "Keeley Milne",
       "publishedAt": "2026-12-29",
@@ -339,7 +381,7 @@
           "paragraphs": [
             {
               "en": "Jeff Browning opens up about his recovery and why he believes ultrarunners need to spend less time racing",
-              "fr": ""
+              "fr": "Selon Canadian Running Magazine, l'ultrarunner américain chevronné Jeff Browning discute de sa récupération après un arrêt cardiaque à l'UTMB."
             }
           ]
         }
@@ -1272,14 +1314,14 @@
     {
       "id": "rss-irunfar-dyo0og",
       "slug": "irunfar-mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races-dyo0",
-      "category": "gear",
+      "category": "training",
       "title": {
         "en": "Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races",
-        "fr": ""
+        "fr": "Force mentale, blessures liées aux plaques carbone et récupération après des courses consécutives"
       },
       "excerpt": {
         "en": "Your questions, our coach's answers. This is our Ask the Pro monthly column. Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races by Gabe Joyes.",
-        "fr": ""
+        "fr": "Dans la chronique mensuelle Ask the Pro d'iRunFar par Gabe Joyes, un entraîneur répond aux questions sur la force mentale, les blessures et la récupération."
       },
       "author": "Gabe Joyes",
       "publishedAt": "2026-12-23",
@@ -1305,7 +1347,7 @@
           "paragraphs": [
             {
               "en": "Your questions, our coach's answers. This is our Ask the Pro monthly column. Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races by Gabe Joyes.",
-              "fr": ""
+              "fr": "Dans la chronique mensuelle Ask the Pro d'iRunFar par Gabe Joyes, un entraîneur répond aux questions sur la force mentale, les blessures et la récupération."
             }
           ]
         }
