@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:20:10.667Z",
+  "generatedAt": "2026-12-31T05:54:33.788Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "dcrainmaker",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 1
+      "addedToQueue": 2
     },
     {
       "sourceId": "distances-plus",
@@ -39,7 +39,7 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "canadian-running",
@@ -47,10 +47,136 @@
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
       "rawCount": 9,
-      "addedToQueue": 5
+      "addedToQueue": 1
     }
   ],
   "articles": [
+    {
+      "id": "rss-athletics-weekly-h9i42j",
+      "slug": "athletics-weekly-aw-s-10-most-read-stories-of-2026-h9i4",
+      "category": "news",
+      "title": {
+        "en": "AW’s 10 most-read stories of 2026",
+        "fr": "Les 10 articles les plus lus de AW en 2026"
+      },
+      "excerpt": {
+        "en": "From a foot that “exploded” to a sand pit nobody had raked, these are the articles you clicked on most",
+        "fr": "Athletics Weekly dévoile ses 10 articles les plus lus de 2026, allant d'un pied « explosé » à un bac à sable non ratissé, selon Athletics Weekly."
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2026-12-31T05:54:19.480Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "AW’s 10 most-read stories of 2026",
+        "fr": "AW’s 10 most-read stories of 2026"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/aws-10-most-read-stories-of-2026-1040014728/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "From a foot that “exploded” to a sand pit nobody had raked, these are the articles you clicked on most",
+              "fr": "Athletics Weekly dévoile ses 10 articles les plus lus de 2026, allant d'un pied « explosé » à un bac à sable non ratissé, selon Athletics Weekly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i42k",
+      "slug": "athletics-weekly-jenny-meadows-and-trevor-painter-lead-athletics-names-in-new-year-honour-h9i4",
+      "category": "news",
+      "title": {
+        "en": "Jenny Meadows and Trevor Painter lead athletics names in New Year Honours",
+        "fr": "Jenny Meadows et Trevor Painter en tête des personnalités de l'athlétisme honorées"
+      },
+      "excerpt": {
+        "en": "Jenny Meadows and Trevor Painter have each been made an MBE for services to athletics in the King’s New Year",
+        "fr": "Jenny Meadows et Trevor Painter ont tous deux été nommés MBE pour services rendus à l'athlétisme lors des honneurs du Nouvel An du Roi, selon Athletics Weekly."
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-31T05:54:19.480Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Jenny Meadows and Trevor Painter lead athletics names in New Year Honours",
+        "fr": "Jenny Meadows and Trevor Painter lead athletics names in New Year Honours"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/jenny-meadows-and-trevor-painter-lead-athletics-names-in-new-year-honours-1040014729/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Jenny Meadows and Trevor Painter have each been made an MBE for services to athletics in the King’s New Year",
+              "fr": "Jenny Meadows et Trevor Painter ont tous deux été nommés MBE pour services rendus à l'athlétisme lors des honneurs du Nouvel An du Roi, selon Athletics Weekly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9p7x",
+      "slug": "canadian-running-our-writers-favourite-stories-of-2026-1yy9",
+      "category": "news",
+      "title": {
+        "en": "Our writers’ favourite stories of 2026",
+        "fr": "Les articles préférés de nos rédacteurs en 2026"
+      },
+      "excerpt": {
+        "en": "We have four staff writers who love covering everything from trail to sprints, and we thought we'd share some of our favourite articles from this year",
+        "fr": "Canadian Running Magazine partage une sélection d'articles préférés de ses quatre rédacteurs couvrant le trail et les sprints en 2026."
+      },
+      "author": "Hayden West",
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-31T05:54:19.480Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Our writers’ favourite stories of 2026",
+        "fr": "Our writers’ favourite stories of 2026"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/our-writers-favourite-stories-of-2026/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "We have four staff writers who love covering everything from trail to sprints, and we thought we'd share some of our favourite articles from this year",
+              "fr": "Canadian Running Magazine partage une sélection d'articles préférés de ses quatre rédacteurs couvrant le trail et les sprints en 2026."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-irunfar-dynitz",
       "slug": "irunfar-one-last-time-a-conversation-with-emelie-forsberg-dyni",
@@ -309,11 +435,11 @@
       "category": "news",
       "title": {
         "en": "India takes aim at doping with potential 10-year prison sentences",
-        "fr": ""
+        "fr": "L'Inde vise le dopage avec de potentielles peines de prison de 10 ans"
       },
       "excerpt": {
         "en": "Suppliers and coaches could face jail time and fines under proposed anti-doping legislation",
-        "fr": ""
+        "fr": "Les fournisseurs et les entraîneurs pourraient faire face à de la prison et des amendes en vertu d'un projet de loi antidopage, selon Canadian Running Magazine."
       },
       "author": "Sarah Sussman",
       "publishedAt": "2026-12-29",
@@ -339,7 +465,7 @@
           "paragraphs": [
             {
               "en": "Suppliers and coaches could face jail time and fines under proposed anti-doping legislation",
-              "fr": ""
+              "fr": "Les fournisseurs et les entraîneurs pourraient faire face à de la prison et des amendes en vertu d'un projet de loi antidopage, selon Canadian Running Magazine."
             }
           ]
         }
@@ -351,11 +477,11 @@
       "category": "marathons",
       "title": {
         "en": "Marathon times are getting faster at an unprecedented rate",
-        "fr": ""
+        "fr": "Les temps de marathon progressent à un rythme sans précédent"
       },
       "excerpt": {
         "en": "The depth of elite marathon times improved in 2026, but how did Canadians stack up?",
-        "fr": ""
+        "fr": "Canadian Running Magazine rapporte que la profondeur des temps de marathon d'élite s'est nettement améliorée en 2026, soulevant la question des performances des Canadiens."
       },
       "author": "Will Kennedy",
       "publishedAt": "2026-12-29",
@@ -381,7 +507,7 @@
           "paragraphs": [
             {
               "en": "The depth of elite marathon times improved in 2026, but how did Canadians stack up?",
-              "fr": ""
+              "fr": "Canadian Running Magazine rapporte que la profondeur des temps de marathon d'élite s'est nettement améliorée en 2026, soulevant la question des performances des Canadiens."
             }
           ]
         }
