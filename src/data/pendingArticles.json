@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:54:33.788Z",
+  "generatedAt": "2026-12-31T19:44:34.262Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "dcrainmaker",
@@ -39,18 +39,186 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "canadian-running",
       "sourceName": "Canadian Running Magazine",
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
-      "rawCount": 9,
-      "addedToQueue": 1
+      "rawCount": 0,
+      "addedToQueue": 0
     }
   ],
   "articles": [
+    {
+      "id": "rss-irunfar-dynjlg",
+      "slug": "irunfar-best-of-irunfar-in-2026-dynj",
+      "category": "trail",
+      "title": {
+        "en": "Best of iRunFar in 2026",
+        "fr": "Le meilleur d'iRunFar en 2026"
+      },
+      "excerpt": {
+        "en": "Ending a decade, starting an age: a look at iRunFar's last year. Best of iRunFar in 2026 by Eszter Horanyi.",
+        "fr": "Selon iRunFar, Eszter Horanyi revient sur la dernière année de la publication alors qu'elle achève une décennie et ouvre une nouvelle ère."
+      },
+      "author": "Eszter Horanyi",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2026-12-31T19:43:40.934Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Best of iRunFar in 2026",
+        "fr": "Best of iRunFar in 2026"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/best-of-irunfar-in-2026",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "Ending a decade, starting an age: a look at iRunFar's last year. Best of iRunFar in 2026 by Eszter Horanyi.",
+              "fr": "Selon iRunFar, Eszter Horanyi revient sur la dernière année de la publication alors qu'elle achève une décennie et ouvre une nouvelle ère."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i43b",
+      "slug": "athletics-weekly-charlotte-dannatt-and-flavien-szot-claim-5km-victories-in-battersea-h9i4",
+      "category": "news",
+      "title": {
+        "en": "Charlotte Dannatt and Flavien Szot claim 5km victories in Battersea",
+        "fr": "Charlotte Dannatt et Flavien Szot remportent le 5 km à Battersea"
+      },
+      "excerpt": {
+        "en": "Fast times were once again on show at the annual end-of-year SportsShoes Podium NYE event in London. Charlotte Dannatt and",
+        "fr": "Selon Athletics Weekly, Charlotte Dannatt et Flavien Szot ont remporté le 5 km avec des temps rapides lors de l'événement annuel SportsShoes Podium NYE à Londres."
+      },
+      "author": "Tim Adams",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2026-12-31T19:43:40.934Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Charlotte Dannatt and Flavien Szot claim 5km victories in Battersea",
+        "fr": "Charlotte Dannatt and Flavien Szot claim 5km victories in Battersea"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/charlotte-dannatt-and-flavien-szot-claim-5km-victories-in-battersea-1040014735/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Fast times were once again on show at the annual end-of-year SportsShoes Podium NYE event in London. Charlotte Dannatt and",
+              "fr": "Selon Athletics Weekly, Charlotte Dannatt et Flavien Szot ont remporté le 5 km avec des temps rapides lors de l'événement annuel SportsShoes Podium NYE à Londres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i438",
+      "slug": "athletics-weekly-four-in-a-row-for-nadia-battocletti-at-the-boclassic-h9i4",
+      "category": "news",
+      "title": {
+        "en": "Four in a row for Nadia Battocletti at the BOclassic",
+        "fr": ""
+      },
+      "excerpt": {
+        "en": "Italian star survives slippery streets in Bolzano to make history on New Year’s Eve, while Yeman Crippa’s hopes disappear with",
+        "fr": ""
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2026-12-31T19:43:40.934Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Four in a row for Nadia Battocletti at the BOclassic",
+        "fr": "Four in a row for Nadia Battocletti at the BOclassic"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/four-in-a-row-for-nadia-battocletti-at-the-boclassic-1040014732/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "Italian star survives slippery streets in Bolzano to make history on New Year’s Eve, while Yeman Crippa’s hopes disappear with",
+              "fr": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-ur95z5",
+      "slug": "believe-in-the-run-we-re-not-really-sure-who-should-run-in-mizuno-s-200-race-day-shoe-ur95",
+      "category": "gear",
+      "title": {
+        "en": "We're not really sure who should run in Mizuno's $200 race day shoe",
+        "fr": "Test de la Mizuno Hyperwarp Racer"
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": "Believe in the Run teste la Mizuno Hyperwarp Racer à 200 $, s'interrogeant sur le type de coureur auquel cette chaussure de compétition est destinée."
+      },
+      "author": "Kaleb Kabakjian",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2026-12-31T19:43:40.934Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "We're not really sure who should run in Mizuno's $200 race day shoe",
+        "fr": "We're not really sure who should run in Mizuno's $200 race day shoe"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-racer-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": "Believe in the Run teste la Mizuno Hyperwarp Racer à 200 $, s'interrogeant sur le type de coureur auquel cette chaussure de compétition est destinée."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-athletics-weekly-h9i42j",
       "slug": "athletics-weekly-aw-s-10-most-read-stories-of-2026-h9i4",
@@ -519,11 +687,11 @@
       "category": "news",
       "title": {
         "en": "At 80, this Ontario runner is still crushing records",
-        "fr": ""
+        "fr": "À 80 ans, cette coureuse de l'Ontario bat toujours des records"
       },
       "excerpt": {
         "en": "Canadian record-holder Nancy Wells shares how she trains to keep running fast",
-        "fr": ""
+        "fr": "La detentrice d'un record canadien Nancy Wells partage ses secrets d'entrainement pour maintenir sa vitesse a 80 ans, selon Canadian Running Magazine."
       },
       "author": "Keeley Milne",
       "publishedAt": "2026-12-29",
@@ -549,7 +717,7 @@
           "paragraphs": [
             {
               "en": "Canadian record-holder Nancy Wells shares how she trains to keep running fast",
-              "fr": ""
+              "fr": "La detentrice d'un record canadien Nancy Wells partage ses secrets d'entrainement pour maintenir sa vitesse a 80 ans, selon Canadian Running Magazine."
             }
           ]
         }
