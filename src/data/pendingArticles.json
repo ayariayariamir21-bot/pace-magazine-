@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:44:34.262Z",
+  "generatedAt": "2027-01-01T06:20:40.783Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "dcrainmaker",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 2
+      "addedToQueue": 0
     },
     {
       "sourceId": "distances-plus",
@@ -39,18 +39,186 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 1
+      "addedToQueue": 0
     },
     {
       "sourceId": "canadian-running",
       "sourceName": "Canadian Running Magazine",
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
-      "rawCount": 0,
-      "addedToQueue": 0
+      "rawCount": 9,
+      "addedToQueue": 4
     }
   ],
   "articles": [
+    {
+      "id": "rss-canadian-running-1yy9nvp",
+      "slug": "canadian-running-clever-tricks-to-stick-to-your-running-resolutions-in-the-new-year-1yy9",
+      "category": "training",
+      "title": {
+        "en": "Clever tricks to stick to your running resolutions in the New Year",
+        "fr": "Astuces ingénieuses pour tenir vos résolutions de course à pied au Nouvel An"
+      },
+      "excerpt": {
+        "en": "This year, don't give up in February",
+        "fr": "Canadian Running Magazine partage des astuces ingénieuses pour aider les coureurs à tenir leurs résolutions et éviter d'abandonner en février."
+      },
+      "author": "Will Kennedy",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01T06:20:31.469Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Clever tricks to stick to your running resolutions in the New Year",
+        "fr": "Clever tricks to stick to your running resolutions in the New Year"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/sections/training/clever-tricks-to-stick-to-your-running-resolutions-in-the-new-year/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "This year, don't give up in February",
+              "fr": "Canadian Running Magazine partage des astuces ingénieuses pour aider les coureurs à tenir leurs résolutions et éviter d'abandonner en février."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9re9",
+      "slug": "canadian-running-how-accidentally-running-100k-has-become-a-winnipeg-holiday-tradition-1yy9",
+      "category": "trail",
+      "title": {
+        "en": "How accidentally running 100K has become a Winnipeg holiday tradition",
+        "fr": "Comment courir accidentellement 100 km est devenu une tradition des Fêtes à Winnipeg"
+      },
+      "excerpt": {
+        "en": "Junel Malapad turned his Boxing Day long run into an annual charity event",
+        "fr": "Selon Canadian Running Magazine, Junel Malapad a transformé sa longue course accidentelle du lendemain de Noël en événement caritatif annuel à Winnipeg."
+      },
+      "author": "Will Kennedy",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01T06:20:31.469Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "How accidentally running 100K has become a Winnipeg holiday tradition",
+        "fr": "How accidentally running 100K has become a Winnipeg holiday tradition"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/how-accidentally-running-100k-has-become-a-winnipeg-holiday-tradition/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Junel Malapad turned his Boxing Day long run into an annual charity event",
+              "fr": "Selon Canadian Running Magazine, Junel Malapad a transformé sa longue course accidentelle du lendemain de Noël en événement caritatif annuel à Winnipeg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9rgs",
+      "slug": "canadian-running-yomif-kejelcha-aiming-for-a-1-57-marathon-and-olympic-gold-at-la28-1yy9",
+      "category": "news",
+      "title": {
+        "en": "Yomif Kejelcha aiming for a 1:57 marathon and Olympic gold at LA28",
+        "fr": "Yomif Kejelcha vise un marathon en 1h57 et l'or olympique à LA28"
+      },
+      "excerpt": {
+        "en": "The Ethiopian distance star wants to go even faster after finishing 11 seconds behind Sabastian Sawe in his historic marathon debut",
+        "fr": "Selon Canadian Running Magazine, la star éthiopienne de la distance Yomif Kejelcha vise un marathon en 1h57 et l'or olympique à LA28 après ses débuts historiques."
+      },
+      "author": "Sarah Sussman",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01T06:20:31.469Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Yomif Kejelcha aiming for a 1:57 marathon and Olympic gold at LA28",
+        "fr": "Yomif Kejelcha aiming for a 1:57 marathon and Olympic gold at LA28"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/yomif-kejelcha-aiming-for-a-157-marathon-and-olympic-gold-at-la28/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "The Ethiopian distance star wants to go even faster after finishing 11 seconds behind Sabastian Sawe in his historic marathon debut",
+              "fr": "Selon Canadian Running Magazine, la star éthiopienne de la distance Yomif Kejelcha vise un marathon en 1h57 et l'or olympique à LA28 après ses débuts historiques."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9que",
+      "slug": "canadian-running-can-artificial-intelligence-really-help-you-train-better-1yy9",
+      "category": "technology",
+      "title": {
+        "en": "Can artificial intelligence really help you train better?",
+        "fr": "L'intelligence artificielle peut-elle vraiment vous aider à mieux vous entraîner ?"
+      },
+      "excerpt": {
+        "en": "Two-time Olympian turned full-time running coach Luc Bruchet shares how AI is reshaping his coaching practices, and the risks that come with putting something as human as running into the hands of computers",
+        "fr": "Selon Canadian Running Magazine, l'olympien et entraîneur Luc Bruchet discute de la façon dont l'IA transforme l'entraînement et des risques liés à l'informatique."
+      },
+      "author": "John Gay",
+      "publishedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01T06:20:31.469Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Can artificial intelligence really help you train better?",
+        "fr": "Can artificial intelligence really help you train better?"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/shakeout-podcast/can-artificial-intelligence-really-help-you-train-better/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "Two-time Olympian turned full-time running coach Luc Bruchet shares how AI is reshaping his coaching practices, and the risks that come with putting something as human as running into the hands of computers",
+              "fr": "Selon Canadian Running Magazine, l'olympien et entraîneur Luc Bruchet discute de la façon dont l'IA transforme l'entraînement et des risques liés à l'informatique."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-irunfar-dynjlg",
       "slug": "irunfar-best-of-irunfar-in-2026-dynj",
@@ -141,11 +309,11 @@
       "category": "news",
       "title": {
         "en": "Four in a row for Nadia Battocletti at the BOclassic",
-        "fr": ""
+        "fr": "Quatre à la suite pour Nadia Battocletti au BOclassic"
       },
       "excerpt": {
         "en": "Italian star survives slippery streets in Bolzano to make history on New Year’s Eve, while Yeman Crippa’s hopes disappear with",
-        "fr": ""
+        "fr": "Selon Athletics Weekly, la star italienne Nadia Battocletti a écrit l'histoire en remportant son quatrième titre consécutif au BOclassic le soir du Nouvel An malgré des rues glissantes à Bolzano."
       },
       "author": "Jason Henderson",
       "publishedAt": "2026-12-31",
@@ -171,7 +339,7 @@
           "paragraphs": [
             {
               "en": "Italian star survives slippery streets in Bolzano to make history on New Year’s Eve, while Yeman Crippa’s hopes disappear with",
-              "fr": ""
+              "fr": "Selon Athletics Weekly, la star italienne Nadia Battocletti a écrit l'histoire en remportant son quatrième titre consécutif au BOclassic le soir du Nouvel An malgré des rues glissantes à Bolzano."
             }
           ]
         }
