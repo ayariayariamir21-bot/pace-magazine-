@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:20:40.783Z",
+  "generatedAt": "2027-01-01T19:42:31.202Z",
   "summaries": [
     {
       "sourceId": "irunfar",
@@ -7,7 +7,7 @@
       "rssUrl": "https://www.irunfar.com/feed",
       "status": "ok",
       "rawCount": 5,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "dcrainmaker",
@@ -23,7 +23,7 @@
       "rssUrl": "https://athleticsweekly.com/feed",
       "status": "ok",
       "rawCount": 8,
-      "addedToQueue": 0
+      "addedToQueue": 2
     },
     {
       "sourceId": "distances-plus",
@@ -39,7 +39,7 @@
       "rssUrl": "https://believeintherun.com/feed/",
       "status": "ok",
       "rawCount": 12,
-      "addedToQueue": 0
+      "addedToQueue": 1
     },
     {
       "sourceId": "canadian-running",
@@ -47,10 +47,220 @@
       "rssUrl": "https://runningmagazine.ca/feed/",
       "status": "ok",
       "rawCount": 9,
-      "addedToQueue": 4
+      "addedToQueue": 1
     }
   ],
   "articles": [
+    {
+      "id": "rss-irunfar-dyo1f4",
+      "slug": "irunfar-there-from-here-an-essay-by-ben-dhiman-dyo1",
+      "category": "trail",
+      "title": {
+        "en": "There From Here: An Essay by Ben Dhiman",
+        "fr": "There From Here : un essai de Ben Dhiman"
+      },
+      "excerpt": {
+        "en": "On effort and the primal need to do the work of running. There From Here: An Essay by Ben Dhiman by Ben Dhiman.",
+        "fr": "Ben Dhiman partage un essai sur l'effort et le besoin primordial d'accomplir le travail de la course, selon iRunFar."
+      },
+      "author": "Ben Dhiman",
+      "publishedAt": "2027-01-01",
+      "fetchedAt": "2027-01-01T19:42:13.547Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "There From Here: An Essay by Ben Dhiman",
+        "fr": "There From Here: An Essay by Ben Dhiman"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "irunfar",
+      "sourceName": "iRunFar",
+      "originalUrl": "https://www.irunfar.com/there-from-here-an-essay-by-ben-dhiman",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (iRunFar)",
+            "fr": "Résumé éditorial (iRunFar)"
+          },
+          "paragraphs": [
+            {
+              "en": "On effort and the primal need to do the work of running. There From Here: An Essay by Ben Dhiman by Ben Dhiman.",
+              "fr": "Ben Dhiman partage un essai sur l'effort et le besoin primordial d'accomplir le travail de la course, selon iRunFar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i437",
+      "slug": "athletics-weekly-european-1500m-champion-john-whetton-dies-aged-85-h9i4",
+      "category": "news",
+      "title": {
+        "en": "European 1500m champion John Whetton dies aged 85",
+        "fr": "Le champion d'Europe du 1500m John Whetton est mort à 85 ans"
+      },
+      "excerpt": {
+        "en": "He won European gold a day before his old training partner Ron Hill, never wore spikes on the boards and",
+        "fr": "Selon Athletics Weekly, le champion d'Europe du 1500m John Whetton est décédé à l'âge de 85 ans. Il avait notamment remporté l'or européen un jour avant son ancien partenaire d'entraînement Ron Hill."
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2027-01-01",
+      "fetchedAt": "2027-01-01T19:42:13.547Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "European 1500m champion John Whetton dies aged 85",
+        "fr": "European 1500m champion John Whetton dies aged 85"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/european-1500m-champion-john-whetton-dies-aged-85-1040014731/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "He won European gold a day before his old training partner Ron Hill, never wore spikes on the boards and",
+              "fr": "Selon Athletics Weekly, le champion d'Europe du 1500m John Whetton est décédé à l'âge de 85 ans. Il avait notamment remporté l'or européen un jour avant son ancien partenaire d'entraînement Ron Hill."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-athletics-weekly-h9i445",
+      "slug": "athletics-weekly-hetherington-and-purves-win-as-hogmanhoway-5km-almost-doubles-in-size-h9i4",
+      "category": "news",
+      "title": {
+        "en": "Hetherington and Purves win as HogmanHOWAY 5km almost doubles in size",
+        "fr": "Hetherington et Purves s'imposent alors que le 5 km HogmanHOWAY double presque de taille"
+      },
+      "excerpt": {
+        "en": "More than 2500 runners see out 2026 in Newcastle as the route takes in Northumberland Street. Ellis Hetherington and Rhian",
+        "fr": "Ellis Hetherington et Rhian se sont imposés lors du 5 km HogmanHOWAY à Newcastle, rassemblant plus de 2500 coureurs pour terminer 2026, selon Athletics Weekly."
+      },
+      "author": "Jason Henderson",
+      "publishedAt": "2027-01-01",
+      "fetchedAt": "2027-01-01T19:42:13.547Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Hetherington and Purves win as HogmanHOWAY 5km almost doubles in size",
+        "fr": "Hetherington and Purves win as HogmanHOWAY 5km almost doubles in size"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "athletics-weekly",
+      "sourceName": "Athletics Weekly",
+      "originalUrl": "https://athleticsweekly.com/news/hetherington-and-purves-win-as-hogmanhoway-5km-almost-doubles-in-size-1040014744/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Athletics Weekly)",
+            "fr": "Résumé éditorial (Athletics Weekly)"
+          },
+          "paragraphs": [
+            {
+              "en": "More than 2500 runners see out 2026 in Newcastle as the route takes in Northumberland Street. Ellis Hetherington and Rhian",
+              "fr": "Ellis Hetherington et Rhian se sont imposés lors du 5 km HogmanHOWAY à Newcastle, rassemblant plus de 2500 coureurs pour terminer 2026, selon Athletics Weekly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-believe-in-the-run-7eo9mg",
+      "slug": "believe-in-the-run-if-we-had-to-pick-one-mizuno-race-day-shoe-it-would-be-this-one-7eo9",
+      "category": "gear",
+      "title": {
+        "en": "If we had to pick one Mizuno race day shoe, it would be this one",
+        "fr": "Test de la Mizuno Hyperwarp Elite 2 : La chaussure de course ultime"
+      },
+      "excerpt": {
+        "en": "Read the original story on Believe in the Run.",
+        "fr": "Selon Believe in the Run, s'ils devaient choisir une seule chaussure de course Mizuno, ce serait celle-ci."
+      },
+      "author": "Karl Fernandez",
+      "publishedAt": "2027-01-01",
+      "fetchedAt": "2027-01-01T19:42:13.547Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "If we had to pick one Mizuno race day shoe, it would be this one",
+        "fr": "If we had to pick one Mizuno race day shoe, it would be this one"
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "believe-in-the-run",
+      "sourceName": "Believe in the Run",
+      "originalUrl": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-elite-2-review/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Believe in the Run)",
+            "fr": "Résumé éditorial (Believe in the Run)"
+          },
+          "paragraphs": [
+            {
+              "en": "Read the original story on Believe in the Run.",
+              "fr": "Selon Believe in the Run, s'ils devaient choisir une seule chaussure de course Mizuno, ce serait celle-ci."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rss-canadian-running-1yy9rkb",
+      "slug": "canadian-running-ultrarunner-sets-out-to-run-every-street-in-l-a-1yy9",
+      "category": "trail",
+      "title": {
+        "en": "Ultrarunner sets out to run every street in L.A.",
+        "fr": "Un ultrarunner s'apprête à courir toutes les rues de Los Angeles"
+      },
+      "excerpt": {
+        "en": "On Jan. 1, high school history teacher Cal Dobbs will begin his 19,300-km journey, encouraging residents to ditch their cars and explore their neighbourhoods on foot",
+        "fr": "Selon Canadian Running Magazine, le professeur d'histoire et ultrarunner Cal Dobbs entame un périple de 19 300 km le 1er janvier pour courir toutes les rues de L.A."
+      },
+      "author": "Keeley Milne",
+      "publishedAt": "2027-01-01",
+      "fetchedAt": "2027-01-01T19:42:13.547Z",
+      "readingTimeMinutes": 3,
+      "imageUrl": "",
+      "imageAlt": {
+        "en": "Ultrarunner sets out to run every street in L.A.",
+        "fr": "Ultrarunner sets out to run every street in L.A."
+      },
+      "isDemo": false,
+      "status": "pending_review",
+      "originalLanguage": "en",
+      "sourceId": "canadian-running",
+      "sourceName": "Canadian Running Magazine",
+      "originalUrl": "https://runningmagazine.ca/the-scene/ultrarunner-sets-out-to-run-every-street-in-los-angeles/",
+      "sections": [
+        {
+          "heading": {
+            "en": "Editorial Summary (Canadian Running Magazine)",
+            "fr": "Résumé éditorial (Canadian Running Magazine)"
+          },
+          "paragraphs": [
+            {
+              "en": "On Jan. 1, high school history teacher Cal Dobbs will begin his 19,300-km journey, encouraging residents to ditch their cars and explore their neighbourhoods on foot",
+              "fr": "Selon Canadian Running Magazine, le professeur d'histoire et ultrarunner Cal Dobbs entame un périple de 19 300 km le 1er janvier pour courir toutes les rues de L.A."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rss-canadian-running-1yy9nvp",
       "slug": "canadian-running-clever-tricks-to-stick-to-your-running-resolutions-in-the-new-year-1yy9",
